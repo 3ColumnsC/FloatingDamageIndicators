@@ -1,5 +1,5 @@
 {
-  "modmenu.descriptionTranslation.floatingdamageindicators": "Přidává plovoucí čísla poškození nad každý zasažený cíl a také vaše vlastní obdržené poškození. Obarveno podle typu poškození.",
+  "modmenu.descriptionTranslation.floatingdamageindicators": "Zobrazuje plovoucí čísla poškození a léčení nad každým cílem, včetně poškození, které utrpíte, barevně odlišená podle typu poškození a plně konfigurovatelná. Podporuje vlastní styly pro vanilla/modové typy poškození.",
   "floatingdamageindicators.config.title": "Plovoucí Ukazatele Poškození",
   "floatingdamageindicators.config.tab.general": "Obecné",
   "floatingdamageindicators.config.show_damage": "Zobrazovat čísla poškození",
@@ -27,5 +27,17 @@
   "floatingdamageindicators.config.reset_formats.confirm": "Obnovit",
   "floatingdamageindicators.config.open_config": "Otevřít konfigurační soubor",
   "floatingdamageindicators.config.open_config.tooltip": "Upravte barvy, předpony a možnosti podle typu v konfiguračním souboru.",
-  "floatingdamageindicators.config.apply": "Použít"
+  "floatingdamageindicators.config.apply": "Použít",
+  "floatingdamageindicators.config.show_healing": "Zobrazovat čísla léčení",
+  "floatingdamageindicators.config.heal_targets": "Cíle léčení",
+  "floatingdamageindicators.config.heal_targets.players": "Hráči",
+  "floatingdamageindicators.config.heal_targets.all": "Hráči a stvoření",
+  "floatingdamageindicators.config.heal_targets.self": "Jen ty sám",
+  "floatingdamageindicators.config.min_heal": "Minimální léčení",
+  "floatingdamageindicators.config.min_heal_hint": "Léčení pod touto hodnotou se ignoruje. Nastavte 0 pro zobrazení všeho.",
+  "floatingdamageindicators.config.type.heal": "Léčení",
+  "floatingdamageindicators.config.type.magic": "Magické poškození",
+  "floatingdamageindicators.config.tab.custom": "Vlastní",
+  "floatingdamageindicators.config.open_custom": "Otevřít soubor vlastních stylů",
+  "floatingdamageindicators.config.open_custom.tooltip": "Přiřaď libovolnému ID typu poškození vlastní barvu a prefix. Funguje s jakýmkoli modem; změny se projeví bez restartu."
 }

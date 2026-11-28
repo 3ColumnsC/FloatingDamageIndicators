@@ -1,5 +1,5 @@
 {
-  "modmenu.descriptionTranslation.floatingdamageindicators": "Προσθέτει αιωρούμενους αριθμούς ζημιάς πάνω από κάθε στόχο που χτυπάς, καθώς και τη δική σου ζημιά που δέχεσαι. Χρωματισμένοι ανάλογα με τον τύπο ζημιάς.",
+  "modmenu.descriptionTranslation.floatingdamageindicators": "Εμφανίζει αιωρούμενους αριθμούς ζημιάς και θεραπείας πάνω από κάθε στόχο, συμπεριλαμβανομένης της ζημιάς που δέχεσαι, με χρώματα ανά τύπο ζημιάς και πλήρως ρυθμιζόμενους. Υποστηρίζει προσαρμοσμένα στυλ για τύπους ζημιάς vanilla/mods.",
   "floatingdamageindicators.config.title": "Αιωρούμενοι Δείκτες Ζημιάς",
   "floatingdamageindicators.config.tab.general": "Γενικά",
   "floatingdamageindicators.config.show_damage": "Εμφάνιση αριθμών ζημιάς",
@@ -27,5 +27,17 @@
   "floatingdamageindicators.config.reset_formats.confirm": "Επαναφορά",
   "floatingdamageindicators.config.open_config": "Άνοιγμα αρχείου διαμόρφωσης",
   "floatingdamageindicators.config.open_config.tooltip": "Επεξεργαστείτε χρώματα, προθέματα και επιλογές ανά τύπο στο αρχείο διαμόρφωσης.",
-  "floatingdamageindicators.config.apply": "Εφαρμογή"
+  "floatingdamageindicators.config.apply": "Εφαρμογή",
+  "floatingdamageindicators.config.show_healing": "Εμφάνιση αριθμών θεραπείας",
+  "floatingdamageindicators.config.heal_targets": "Στόχοι θεραπείας",
+  "floatingdamageindicators.config.heal_targets.players": "Παίκτες",
+  "floatingdamageindicators.config.heal_targets.all": "Παίκτες και πλάσματα",
+  "floatingdamageindicators.config.heal_targets.self": "Μόνο εσύ",
+  "floatingdamageindicators.config.min_heal": "Ελάχιστη θεραπεία",
+  "floatingdamageindicators.config.min_heal_hint": "Οι θεραπείες κάτω από αυτή την τιμή αγνοούνται. Ορίστε 0 για να εμφανίζονται όλες.",
+  "floatingdamageindicators.config.type.heal": "Θεραπεία",
+  "floatingdamageindicators.config.type.magic": "Μαγική ζημιά",
+  "floatingdamageindicators.config.tab.custom": "Προσαρμοσμένο",
+  "floatingdamageindicators.config.open_custom": "Άνοιγμα αρχείου προσαρμοσμένων στυλ",
+  "floatingdamageindicators.config.open_custom.tooltip": "Ανάθεσε σε οποιοδήποτε ID τύπου ζημιάς το δικό του χρώμα και πρόθεμα. Λειτουργεί με οποιοδήποτε mod· οι αλλαγές εφαρμόζονται χωρίς επανεκκίνηση."
 }

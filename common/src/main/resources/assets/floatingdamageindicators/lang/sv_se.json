@@ -1,5 +1,5 @@
 {
-  "modmenu.descriptionTranslation.floatingdamageindicators": "Lägger till svävande skadesiffror ovanför varje mål du träffar, samt din egen mottagna skada. Färgkodat efter skadetyp.",
+  "modmenu.descriptionTranslation.floatingdamageindicators": "Visar flytande skade- och läkningssiffror över varje mål, inklusive skadan du själv tar, färgkodade efter skadetyp och helt anpassningsbara. Stöder anpassade stilar för vanilla-/mod-skadetyper.",
   "floatingdamageindicators.config.title": "Svävande Skadeindikatorer",
   "floatingdamageindicators.config.tab.general": "Allmänt",
   "floatingdamageindicators.config.show_damage": "Visa skadesiffror",
@@ -27,5 +27,17 @@
   "floatingdamageindicators.config.reset_formats.confirm": "Återställ",
   "floatingdamageindicators.config.open_config": "Öppna konfigurationsfil",
   "floatingdamageindicators.config.open_config.tooltip": "Redigera färger, prefix och alternativ per typ i konfigurationsfilen.",
-  "floatingdamageindicators.config.apply": "Verkställ"
+  "floatingdamageindicators.config.apply": "Verkställ",
+  "floatingdamageindicators.config.show_healing": "Visa läkningssiffror",
+  "floatingdamageindicators.config.heal_targets": "Läkningsmål",
+  "floatingdamageindicators.config.heal_targets.players": "Spelare",
+  "floatingdamageindicators.config.heal_targets.all": "Spelare och varelser",
+  "floatingdamageindicators.config.heal_targets.self": "Endast dig själv",
+  "floatingdamageindicators.config.min_heal": "Minsta läkning",
+  "floatingdamageindicators.config.min_heal_hint": "Läkningar under detta värde ignoreras. Ställ in på 0 för att visa allt.",
+  "floatingdamageindicators.config.type.heal": "Läkning",
+  "floatingdamageindicators.config.type.magic": "Magisk skada",
+  "floatingdamageindicators.config.tab.custom": "Anpassad",
+  "floatingdamageindicators.config.open_custom": "Öppna anpassad stilmall",
+  "floatingdamageindicators.config.open_custom.tooltip": "Tilldela valfritt skadetyps-ID sin egen färg och prefix. Fungerar med alla mods; ändringar tillämpas utan omstart."
 }

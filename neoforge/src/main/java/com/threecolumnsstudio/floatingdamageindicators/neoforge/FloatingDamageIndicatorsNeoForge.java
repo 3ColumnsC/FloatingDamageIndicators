@@ -25,7 +25,7 @@ public class FloatingDamageIndicatorsNeoForge {
         registrar.playToClient(S2CDamagePacket.TYPE, S2CDamagePacket.CODEC,
             (packet, context) -> context.enqueueWork(packet::enqueue));
 
-        FloatingDamageIndicators.DAMAGE_PACKET_SENDER = (player, pos, damage, type) ->
-            PacketDistributor.sendToPlayer(player, new S2CDamagePacket(pos, damage, type));
+        FloatingDamageIndicators.DAMAGE_PACKET_SENDER = (player, pos, damage, type, id) ->
+            PacketDistributor.sendToPlayer(player, new S2CDamagePacket(pos, damage, type, id));
     }
 }

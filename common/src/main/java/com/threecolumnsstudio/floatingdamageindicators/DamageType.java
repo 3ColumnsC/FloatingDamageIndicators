@@ -8,7 +8,9 @@ public enum DamageType {
     POISON(0x4A9E2F, "\u2697", true),
     WITHER(0x3C3C3C, "\u2620", true),
     RECEIVING(0xAAAAAA, "(You) ", true),
-    INSTANT_KILL(0xFFD700, "\u26A1 INSTANT KILL", false);
+    INSTANT_KILL(0xFFD700, "\u26A1 INSTANT KILL", false),
+    HEAL(0x55FF55, "+", true),
+    MAGIC(0xB06CFF, "\u2727", true);
 
     private final int defaultColor;
     private final String defaultPrefix;

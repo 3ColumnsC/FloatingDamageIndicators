@@ -34,7 +34,7 @@ public final class DamageClassification {
             return DamageType.WITHER;
         if (source.is(DamageTypes.MAGIC) || source.is(DamageTypes.INDIRECT_MAGIC)
                 || msgId.equals("magic") || msgId.equals("indirectMagic"))
-            return DamageType.POISON;
+            return DamageType.MAGIC;
         return DamageType.NORMAL;
     }
 
@@ -42,5 +42,9 @@ public final class DamageClassification {
         return attacker.fallDistance > 0.0F && !attacker.onGround()
                 && !attacker.onClimbable() && !attacker.isInWater()
                 && !attacker.isPassenger() && !attacker.hasEffect(MobEffects.BLINDNESS);
+    }
+
+    public static String typeId(DamageSource source) {
+        return source.typeHolder().unwrapKey().map(key -> key.location().toString()).orElse("");
     }
 }

@@ -1,5 +1,5 @@
 {
-  "modmenu.descriptionTranslation.floatingdamageindicators": "Ajoute des nombres de dégâts flottants au-dessus de chaque cible que vous frappez, ainsi que vos propres dégâts reçus. Codés par couleur selon le type de dégâts.",
+  "modmenu.descriptionTranslation.floatingdamageindicators": "Affiche des nombres flottants de dégâts et de soins au-dessus de chaque cible, y compris les dégâts que vous subissez, colorés selon le type de dégâts et entièrement configurables. Prend en charge des styles personnalisés pour les types de dégâts vanilla/mods.",
   "floatingdamageindicators.config.title": "Indicateurs de Dégâts Flottants",
   "floatingdamageindicators.config.tab.general": "Général",
   "floatingdamageindicators.config.show_damage": "Afficher les nombres de dégâts",
@@ -27,5 +27,17 @@
   "floatingdamageindicators.config.reset_formats.confirm": "Réinitialiser",
   "floatingdamageindicators.config.open_config": "Ouvrir le fichier de configuration",
   "floatingdamageindicators.config.open_config.tooltip": "Modifiez les couleurs, les préfixes et les options par type dans le fichier de configuration.",
-  "floatingdamageindicators.config.apply": "Appliquer"
+  "floatingdamageindicators.config.apply": "Appliquer",
+  "floatingdamageindicators.config.show_healing": "Afficher les nombres de soin",
+  "floatingdamageindicators.config.heal_targets": "Cibles de soin",
+  "floatingdamageindicators.config.heal_targets.players": "Joueurs",
+  "floatingdamageindicators.config.heal_targets.all": "Joueurs et créatures",
+  "floatingdamageindicators.config.heal_targets.self": "Seulement vous",
+  "floatingdamageindicators.config.min_heal": "Soin minimum",
+  "floatingdamageindicators.config.min_heal_hint": "Les soins inférieurs à cette valeur sont ignorés. Mettez 0 pour tout afficher.",
+  "floatingdamageindicators.config.type.heal": "Soin",
+  "floatingdamageindicators.config.type.magic": "Dégâts magiques",
+  "floatingdamageindicators.config.tab.custom": "Personnalisé",
+  "floatingdamageindicators.config.open_custom": "Ouvrir le fichier de styles personnalisés",
+  "floatingdamageindicators.config.open_custom.tooltip": "Attribuez une couleur et un préfixe à n'importe quel ID de type de dégâts. Fonctionne avec tous les mods ; les changements s'appliquent sans redémarrer."
 }

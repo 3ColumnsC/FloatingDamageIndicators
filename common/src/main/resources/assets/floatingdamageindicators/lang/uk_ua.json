@@ -1,5 +1,5 @@
 {
-  "modmenu.descriptionTranslation.floatingdamageindicators": "Додає плаваючі числа шкоди над кожною ціллю, яку ви влучаєте, а також вашу власну отриману шкоду. Забарвлені за типом шкоди.",
+  "modmenu.descriptionTranslation.floatingdamageindicators": "Показує плаваючі числа шкоди та лікування над кожною ціллю, включно з отримуваною вами шкодою, з кольоровим кодуванням за типом шкоди та повним налаштуванням. Підтримує власні стилі для ванільних/модових типів шкоди.",
   "floatingdamageindicators.config.title": "Плаваючі Індикатори Шкоди",
   "floatingdamageindicators.config.tab.general": "Загальні",
   "floatingdamageindicators.config.show_damage": "Показувати числа шкоди",
@@ -27,5 +27,17 @@
   "floatingdamageindicators.config.reset_formats.confirm": "Скинути",
   "floatingdamageindicators.config.open_config": "Відкрити файл конфігурації",
   "floatingdamageindicators.config.open_config.tooltip": "Редагуйте кольори, префікси та параметри за типами у файлі конфігурації.",
-  "floatingdamageindicators.config.apply": "Застосувати"
+  "floatingdamageindicators.config.apply": "Застосувати",
+  "floatingdamageindicators.config.show_healing": "Показувати числа лікування",
+  "floatingdamageindicators.config.heal_targets": "Цілі лікування",
+  "floatingdamageindicators.config.heal_targets.players": "Гравці",
+  "floatingdamageindicators.config.heal_targets.all": "Гравці та істоти",
+  "floatingdamageindicators.config.heal_targets.self": "Лише ти",
+  "floatingdamageindicators.config.min_heal": "Мінімальне лікування",
+  "floatingdamageindicators.config.min_heal_hint": "Лікування нижче цього значення ігнорується. Встановіть 0, щоб показувати все.",
+  "floatingdamageindicators.config.type.heal": "Лікування",
+  "floatingdamageindicators.config.type.magic": "Магічна шкода",
+  "floatingdamageindicators.config.tab.custom": "Власний",
+  "floatingdamageindicators.config.open_custom": "Відкрити файл власних стилів",
+  "floatingdamageindicators.config.open_custom.tooltip": "Призначте будь-якому ID типу шкоди власний колір і префікс. Працює з будь-яким модом; зміни застосовуються без перезапуску."
 }

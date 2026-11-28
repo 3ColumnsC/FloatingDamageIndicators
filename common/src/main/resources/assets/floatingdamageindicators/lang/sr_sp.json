@@ -1,5 +1,5 @@
 {
-  "modmenu.descriptionTranslation.floatingdamageindicators": "Додаје лебдеће бројеве штете изнад сваке мете коју погодиш, као и сопствену примљену штету. Обојено према типу штете.",
+  "modmenu.descriptionTranslation.floatingdamageindicators": "Приказује лебдеће бројеве штете и лечења изнад сваке мете, укључујући штету коју сами примате, обојене према врсти штете и потпуно прилагодљиве. Подржава прилагођене стилове за vanilla/mod врсте штете.",
   "floatingdamageindicators.config.title": "Лебдећи Показатељи Штете",
   "floatingdamageindicators.config.tab.general": "Опште",
   "floatingdamageindicators.config.show_damage": "Прикажи бројеве штете",
@@ -27,5 +27,17 @@
   "floatingdamageindicators.config.reset_formats.confirm": "Врати",
   "floatingdamageindicators.config.open_config": "Отвори конфигурациону датотеку",
   "floatingdamageindicators.config.open_config.tooltip": "Уреди боје, префиксе и опције по типу у конфигурационој датотеци.",
-  "floatingdamageindicators.config.apply": "Примени"
+  "floatingdamageindicators.config.apply": "Примени",
+  "floatingdamageindicators.config.show_healing": "Прикажи бројеве лечења",
+  "floatingdamageindicators.config.heal_targets": "Циљеви лечења",
+  "floatingdamageindicators.config.heal_targets.players": "Играчи",
+  "floatingdamageindicators.config.heal_targets.all": "Играчи и створења",
+  "floatingdamageindicators.config.heal_targets.self": "Само ти",
+  "floatingdamageindicators.config.min_heal": "Минимално лечење",
+  "floatingdamageindicators.config.min_heal_hint": "Лечења испод ове вредности се игноришу. Поставите 0 да прикажете све.",
+  "floatingdamageindicators.config.type.heal": "Лечење",
+  "floatingdamageindicators.config.type.magic": "Магична штета",
+  "floatingdamageindicators.config.tab.custom": "Прилагођено",
+  "floatingdamageindicators.config.open_custom": "Отвори датотеку прилагођених стилова",
+  "floatingdamageindicators.config.open_custom.tooltip": "Додели сваком ID-у типа штете сопствену боју и префикс. Ради са сваким модом; промене се примењују без поновног покретања."
 }

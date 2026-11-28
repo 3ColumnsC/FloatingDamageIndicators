@@ -3,7 +3,7 @@
 	"id": "floatingdamageindicators",
 	"version": "${version}",
 	"name": "Floating Damage Indicators",
-	"description": "Adds floating damage numbers above every target you hit, and your own incoming damage too. Color-coded by damage type.",
+	"description": "Floating damage and healing numbers above every target, including your own incoming damage, color-coded by damage type and fully configurable. Supports custom styles for vanilla/modded damage types.",
 	"authors": [
 		"3C Team"
 	],

@@ -15,7 +15,7 @@ public class FloatingDamageIndicatorsFabric implements ModInitializer {
 
         PayloadTypeRegistry.playS2C().register(S2CDamagePacket.TYPE, S2CDamagePacket.CODEC);
 
-        FloatingDamageIndicators.DAMAGE_PACKET_SENDER = (player, pos, damage, type) ->
-            ServerPlayNetworking.send(player, new S2CDamagePacket(pos, damage, type));
+        FloatingDamageIndicators.DAMAGE_PACKET_SENDER = (player, pos, damage, type, id) ->
+            ServerPlayNetworking.send(player, new S2CDamagePacket(pos, damage, type, id));
     }
 }
