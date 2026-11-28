@@ -1,5 +1,5 @@
 {
-  "modmenu.descriptionTranslation.floatingdamageindicators": "Dodaje unoszące się liczby obrażeń nad każdym trafionym celem oraz własne otrzymane obrażenia. Kolorowane według typu obrażeń.",
+  "modmenu.descriptionTranslation.floatingdamageindicators": "Wyświetla pływające liczby obrażeń i leczenia nad każdym celem, w tym otrzymywane obrażenia, kodowane kolorami według typu obrażeń i w pełni konfigurowalne. Obsługuje niestandardowe style dla typów obrażeń vanilla/modyfikacji.",
   "floatingdamageindicators.config.title": "Unoszące się Wskaźniki Obrażeń",
   "floatingdamageindicators.config.tab.general": "Ogólne",
   "floatingdamageindicators.config.show_damage": "Pokaż liczby obrażeń",
@@ -27,5 +27,17 @@
   "floatingdamageindicators.config.reset_formats.confirm": "Zresetuj",
   "floatingdamageindicators.config.open_config": "Otwórz plik konfiguracyjny",
   "floatingdamageindicators.config.open_config.tooltip": "Edytuj kolory, prefiksy i opcje według typu w pliku konfiguracyjnym.",
-  "floatingdamageindicators.config.apply": "Zastosuj"
+  "floatingdamageindicators.config.apply": "Zastosuj",
+  "floatingdamageindicators.config.show_healing": "Pokazuj liczby leczenia",
+  "floatingdamageindicators.config.heal_targets": "Cele leczenia",
+  "floatingdamageindicators.config.heal_targets.players": "Gracze",
+  "floatingdamageindicators.config.heal_targets.all": "Gracze i stworzenia",
+  "floatingdamageindicators.config.heal_targets.self": "Tylko ty",
+  "floatingdamageindicators.config.min_heal": "Minimalne leczenie",
+  "floatingdamageindicators.config.min_heal_hint": "Leczenie poniżej tej wartości jest ignorowane. Ustaw 0, aby pokazać wszystko.",
+  "floatingdamageindicators.config.type.heal": "Leczenie",
+  "floatingdamageindicators.config.type.magic": "Obrażenia magiczne",
+  "floatingdamageindicators.config.tab.custom": "Niestandardowe",
+  "floatingdamageindicators.config.open_custom": "Otwórz plik niestandardowych stylów",
+  "floatingdamageindicators.config.open_custom.tooltip": "Przypisz dowolnemu ID typu obrażeń własny kolor i prefiks. Działa z każdym modem; zmiany są stosowane bez ponownego uruchamiania."
 }

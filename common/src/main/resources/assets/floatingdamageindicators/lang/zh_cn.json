@@ -1,5 +1,5 @@
 {
-  "modmenu.descriptionTranslation.floatingdamageindicators": "在你击中的每个目标上方显示漂浮的伤害数字，也包括你自己受到的伤害。按伤害类型着色。",
+  "modmenu.descriptionTranslation.floatingdamageindicators": "在每个目标上方显示伤害和治疗数字（包括你受到的伤害），按伤害类型着色并可完全配置。支持为原版/模组伤害类型设置自定义样式。",
   "floatingdamageindicators.config.title": "漂浮伤害指示器",
   "floatingdamageindicators.config.tab.general": "通用",
   "floatingdamageindicators.config.show_damage": "显示伤害数字",
@@ -27,5 +27,17 @@
   "floatingdamageindicators.config.reset_formats.confirm": "重置",
   "floatingdamageindicators.config.open_config": "打开配置文件",
   "floatingdamageindicators.config.open_config.tooltip": "在配置文件中编辑颜色、前缀和按类型的选项。",
-  "floatingdamageindicators.config.apply": "应用"
+  "floatingdamageindicators.config.apply": "应用",
+  "floatingdamageindicators.config.show_healing": "显示治疗数字",
+  "floatingdamageindicators.config.heal_targets": "治疗目标",
+  "floatingdamageindicators.config.heal_targets.players": "玩家",
+  "floatingdamageindicators.config.heal_targets.all": "玩家和生物",
+  "floatingdamageindicators.config.heal_targets.self": "仅自己",
+  "floatingdamageindicators.config.min_heal": "最小治疗量",
+  "floatingdamageindicators.config.min_heal_hint": "低于此数值的治疗将被忽略。设为 0 以显示全部。",
+  "floatingdamageindicators.config.type.heal": "治疗",
+  "floatingdamageindicators.config.type.magic": "魔法伤害",
+  "floatingdamageindicators.config.tab.custom": "自定义",
+  "floatingdamageindicators.config.open_custom": "打开自定义样式文件",
+  "floatingdamageindicators.config.open_custom.tooltip": "为任意伤害类型 ID 指定其颜色和前缀。适用于任何模组；更改无需重启即可生效。"
 }

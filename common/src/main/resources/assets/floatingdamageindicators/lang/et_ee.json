@@ -1,5 +1,5 @@
 {
-  "modmenu.descriptionTranslation.floatingdamageindicators": "Lisab hõljuvad kahjunumbrid iga tabatud sihtmärgi kohale, samuti sinu enda saadud kahju. Värvitud kahjutüübi järgi.",
+  "modmenu.descriptionTranslation.floatingdamageindicators": "Kuvab iga sihtmärgi kohal hõljuvad kahjustus- ja paranemisnumbrid, sealhulgas sinu enda saadud kahjustus, kahjustustüübi järgi värvikooditud ja täielikult kohandatavad. Toetab kohandatud stiile vanilla-/modi-kahjustustüüpidele.",
   "floatingdamageindicators.config.title": "Hõljuvad Kahjuindikaatorid",
   "floatingdamageindicators.config.tab.general": "Üldine",
   "floatingdamageindicators.config.show_damage": "Näita kahjunumbreid",
@@ -27,5 +27,17 @@
   "floatingdamageindicators.config.reset_formats.confirm": "Lähtesta",
   "floatingdamageindicators.config.open_config": "Ava seadistusfail",
   "floatingdamageindicators.config.open_config.tooltip": "Muuda värve, eesliiteid ja tüübipõhiseid valikuid seadistusfailis.",
-  "floatingdamageindicators.config.apply": "Rakenda"
+  "floatingdamageindicators.config.apply": "Rakenda",
+  "floatingdamageindicators.config.show_healing": "Kuva paranemisnumbrid",
+  "floatingdamageindicators.config.heal_targets": "Paranemise sihtmärgid",
+  "floatingdamageindicators.config.heal_targets.players": "Mängijad",
+  "floatingdamageindicators.config.heal_targets.all": "Mängijad ja olendid",
+  "floatingdamageindicators.config.heal_targets.self": "Ainult sina ise",
+  "floatingdamageindicators.config.min_heal": "Minimaalne paranemine",
+  "floatingdamageindicators.config.min_heal_hint": "Sellest väärtusest väiksemad paranemised jäetakse vahele. Sea 0, et näidata kõiki.",
+  "floatingdamageindicators.config.type.heal": "Paranemine",
+  "floatingdamageindicators.config.type.magic": "Maagiline kahjustus",
+  "floatingdamageindicators.config.tab.custom": "Kohandatud",
+  "floatingdamageindicators.config.open_custom": "Ava kohandatud stiilifail",
+  "floatingdamageindicators.config.open_custom.tooltip": "Määra mis tahes kahjustustüübi ID-le oma värv ja eesliide. Töötab iga modiga; muudatused rakenduvad ilma taaskäivitamata."
 }

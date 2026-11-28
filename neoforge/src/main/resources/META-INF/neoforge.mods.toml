@@ -8,7 +8,7 @@ version = "${file.jarVersion}"
 displayName = "Floating Damage Indicators"
 authors = "3C Team"
 description = '''
-Adds floating damage numbers above every target you hit, and your own incoming damage too. Color-coded by damage type.
+Floating damage and healing numbers above every target, including your own incoming damage, color-coded by damage type and fully configurable. Supports custom styles for vanilla/modded damage types.
 '''
 displayURL = "https://modrinth.com/mod/floating-damage-indicators"
 logoFile = "assets/floatingdamageindicators/icon.png"

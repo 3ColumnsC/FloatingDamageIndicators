@@ -2,6 +2,7 @@ package com.threecolumnsstudio.floatingdamageindicators.client.screen;
 
 import com.threecolumnsstudio.floatingdamageindicators.DamageType;
 import com.threecolumnsstudio.floatingdamageindicators.FloatingDamageIndicators;
+import com.threecolumnsstudio.floatingdamageindicators.HealTargets;
 import com.threecolumnsstudio.floatingdamageindicators.ModConfig;
 
 import net.minecraft.client.gui.GuiGraphicsExtractor;
@@ -32,6 +33,7 @@ public final class FormatConfigScreen extends Screen {
     private static final int BUTTON_WIDTH = 100;
     private static final int FIELD_SPACING = 4;
     private static final int PREFIX_FIELD_WIDTH = 180;
+    private static final int MIN_HEAL_FIELD_WIDTH = 80;
 
     private final FloatingDamageIndicatorsConfigScreen parent;
     private final DamageType type;
@@ -44,6 +46,8 @@ public final class FormatConfigScreen extends Screen {
     private boolean showDamage;
     private String prefix;
     private String color;
+    private float minHealAmount;
+    private HealTargets healTargets;
 
     public FormatConfigScreen(FloatingDamageIndicatorsConfigScreen parent, DamageType type) {
         super(FormatLabels.forType(type));
@@ -55,11 +59,16 @@ public final class FormatConfigScreen extends Screen {
     }
 
     private void readConfig() {
-        ModConfig.FormatEntry format = ModConfig.get().getEffectiveFormat(this.type);
+        ModConfig config = ModConfig.get();
+        ModConfig.FormatEntry format = config.getEffectiveFormat(this.type);
         this.enabled = format.enabled;
         this.showDamage = format.showDamage;
         this.prefix = ModConfig.sanitizePrefix(this.type, format.prefix);
         this.color = ModConfig.sanitizeColor(this.type, format.color);
+        if (this.type == DamageType.HEAL) {
+            this.minHealAmount = config.minHealAmount;
+            this.healTargets = config.healTargets == null ? ModConfig.DEFAULT_HEAL_TARGETS : config.healTargets;
+        }
     }
 
     @Override
@@ -107,6 +116,10 @@ public final class FormatConfigScreen extends Screen {
 
         rows.addChild(prefixRow());
         rows.addChild(colorRow());
+        if (this.type == DamageType.HEAL) {
+            rows.addChild(healTargetsButton());
+            rows.addChild(minHealRow());
+        }
 
         return grid;
     }
@@ -143,12 +156,66 @@ public final class FormatConfigScreen extends Screen {
         return row;
     }
 
+    private CycleButton<HealTargets> healTargetsButton() {
+        CycleButton<HealTargets> button = CycleButton.builder(
+                value -> Component.translatable(value.translationKey()),
+                this.healTargets == null ? ModConfig.DEFAULT_HEAL_TARGETS : this.healTargets)
+            .withValues(HealTargets.values())
+            .create(0, 0, WIDGET_WIDTH, WIDGET_HEIGHT,
+                Component.translatable("floatingdamageindicators.config.heal_targets"),
+                (cycleButton, value) -> this.healTargets = value);
+        button.setTooltip(Tooltip.create(
+            Component.translatable("floatingdamageindicators.config.server_side")));
+        return button;
+    }
+
+    private LinearLayout minHealRow() {
+        int labelWidth = WIDGET_WIDTH - MIN_HEAL_FIELD_WIDTH - FIELD_SPACING;
+        LinearLayout row = LinearLayout.horizontal().spacing(FIELD_SPACING);
+        row.addChild(new StringWidget(labelWidth, WIDGET_HEIGHT,
+            Component.translatable("floatingdamageindicators.config.min_heal"), this.font));
+
+        EditBox field = new EditBox(this.font, MIN_HEAL_FIELD_WIDTH, WIDGET_HEIGHT,
+            Component.translatable("floatingdamageindicators.config.min_heal"));
+        field.setValue(Float.toString(this.minHealAmount));
+        field.setResponder(value -> {
+            Float parsed = parseMinHeal(value);
+            if (parsed != null) {
+                this.minHealAmount = parsed;
+            }
+        });
+        field.setTooltip(Tooltip.create(
+            Component.translatable("floatingdamageindicators.config.min_heal_hint")));
+        row.addChild(field);
+        return row;
+    }
+
+    private static Float parseMinHeal(String text) {
+        if (text == null || text.isBlank()) {
+            return null;
+        }
+        try {
+            float value = Float.parseFloat(text.trim());
+            return Float.isFinite(value) && value >= 0.0f ? value : null;
+        } catch (NumberFormatException e) {
+            return null;
+        }
+    }
+
     private void apply() {
-        ModConfig.FormatEntry format = ModConfig.get().ensureFormat(this.type);
+        ModConfig config = ModConfig.get();
+        ModConfig.FormatEntry format = config.ensureFormat(this.type);
         format.enabled = this.enabled;
         format.showDamage = this.showDamage;
         format.prefix = ModConfig.sanitizePrefix(this.type, this.prefix);
         format.color = ModConfig.sanitizeColor(this.type, this.color);
+        if (this.type == DamageType.HEAL) {
+            config.minHealAmount = ModConfig.sanitizeMinHeal(this.minHealAmount);
+            config.healTargets = this.healTargets == null ? ModConfig.DEFAULT_HEAL_TARGETS : this.healTargets;
+            if (FloatingDamageIndicators.CONFIG_DIR != null) {
+                ModConfig.updateToggles(FloatingDamageIndicators.CONFIG_DIR);
+            }
+        }
         if (FloatingDamageIndicators.CONFIG_DIR != null) {
             ModConfig.updateFormats(FloatingDamageIndicators.CONFIG_DIR);
         }

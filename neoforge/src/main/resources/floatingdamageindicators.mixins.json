@@ -6,7 +6,8 @@
 		"DamageNumberRenderMixin",
 		"DamageCaptureServerMixin",
 		"DamageCapturePlayerMixin",
-		"EffectTrackingServerMixin"
+		"EffectTrackingServerMixin",
+		"HealCaptureServerMixin"
 	],
 	"injectors": {
 		"defaultRequire": 1

@@ -9,7 +9,9 @@ import net.minecraft.network.protocol.common.custom.CustomPacketPayload;
 import net.minecraft.resources.Identifier;
 import net.minecraft.world.phys.Vec3;
 
-public record S2CDamagePacket(Vec3 position, float damage, DamageType damageType) implements CustomPacketPayload {
+public record S2CDamagePacket(Vec3 position, float damage, DamageType damageType, String damageTypeId) implements CustomPacketPayload {
+    private static final int MAX_ID_LENGTH = 128;
+
     public static final CustomPacketPayload.Type<S2CDamagePacket> TYPE = new CustomPacketPayload.Type<>(
         Identifier.fromNamespaceAndPath(FloatingDamageIndicators.MOD_ID, "damage")
     );
@@ -25,6 +27,8 @@ public record S2CDamagePacket(Vec3 position, float damage, DamageType damageType
         buf.writeDouble(position.z);
         buf.writeFloat(damage);
         buf.writeEnum(damageType);
+        String id = damageTypeId == null || damageTypeId.length() > MAX_ID_LENGTH ? "" : damageTypeId;
+        buf.writeUtf(id, MAX_ID_LENGTH);
     }
 
     public static S2CDamagePacket read(FriendlyByteBuf buf) {
@@ -34,7 +38,13 @@ public record S2CDamagePacket(Vec3 position, float damage, DamageType damageType
         Vec3 pos = new Vec3(x, y, z);
         float damage = validateFinite(buf.readFloat(), 0);
         DamageType dmgType = readEnumSafe(buf);
-        return new S2CDamagePacket(pos, damage, dmgType);
+        String id = readIdSafe(buf);
+        return new S2CDamagePacket(pos, damage, dmgType, id);
+    }
+
+    private static String readIdSafe(FriendlyByteBuf buf) {
+        String id = buf.readUtf(MAX_ID_LENGTH);
+        return Identifier.tryParse(id) == null ? "" : id;
     }
 
     private static double validateFinite(double value, double fallback) {
@@ -61,6 +71,6 @@ public record S2CDamagePacket(Vec3 position, float damage, DamageType damageType
     }
 
     public void enqueue() {
-        ServerDamageData.QUEUE.offer(new ServerDamageData(position, damage, damageType));
+        ServerDamageData.QUEUE.offer(new ServerDamageData(position, damage, damageType, damageTypeId));
     }
 }

@@ -1,5 +1,5 @@
 {
-  "modmenu.descriptionTranslation.floatingdamageindicators": "Lisää kelluvat vahinkoluvut jokaisen osumasi kohteen yläpuolelle sekä oman vastaanottamasi vahingon. Värikoodattu vahinkotyypin mukaan.",
+  "modmenu.descriptionTranslation.floatingdamageindicators": "Näyttää kelluvat vahinko- ja parannusluvut jokaisen kohteen yläpuolella, mukaan lukien itse saamasi vahinko, vahinkotyypin mukaan värikoodattuna ja täysin muokattavana. Tukee mukautettuja tyylejä vanilla-/modivahinkotyypeille.",
   "floatingdamageindicators.config.title": "Kelluvat Vahinkoilmaisimet",
   "floatingdamageindicators.config.tab.general": "Yleiset",
   "floatingdamageindicators.config.show_damage": "Näytä vahinkoluvut",
@@ -27,5 +27,17 @@
   "floatingdamageindicators.config.reset_formats.confirm": "Palauta",
   "floatingdamageindicators.config.open_config": "Avaa asetustiedosto",
   "floatingdamageindicators.config.open_config.tooltip": "Muokkaa värejä, etuliitteitä ja tyyppikohtaisia valintoja asetustiedostossa.",
-  "floatingdamageindicators.config.apply": "Käytä"
+  "floatingdamageindicators.config.apply": "Käytä",
+  "floatingdamageindicators.config.show_healing": "Näytä parannusluvut",
+  "floatingdamageindicators.config.heal_targets": "Parannuksen kohteet",
+  "floatingdamageindicators.config.heal_targets.players": "Pelaajat",
+  "floatingdamageindicators.config.heal_targets.all": "Pelaajat ja olennot",
+  "floatingdamageindicators.config.heal_targets.self": "Vain sinä itse",
+  "floatingdamageindicators.config.min_heal": "Vähimmäisparannus",
+  "floatingdamageindicators.config.min_heal_hint": "Tämän arvon alle jäävät parannukset ohitetaan. Aseta 0 näyttääksesi kaikki.",
+  "floatingdamageindicators.config.type.heal": "Parannus",
+  "floatingdamageindicators.config.type.magic": "Taikavahinko",
+  "floatingdamageindicators.config.tab.custom": "Mukautettu",
+  "floatingdamageindicators.config.open_custom": "Avaa mukautettu tyylitiedosto",
+  "floatingdamageindicators.config.open_custom.tooltip": "Anna mille tahansa vahinkotyypin tunnukselle oma väri ja etuliite. Toimii minkä tahansa modin kanssa; muutokset tulevat voimaan ilman uudelleenkäynnistystä."
 }

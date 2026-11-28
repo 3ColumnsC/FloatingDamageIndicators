@@ -1,5 +1,5 @@
 {
-  "modmenu.descriptionTranslation.floatingdamageindicators": "Adiciona números de dano flutuantes sobre cada alvo que você atingir, e também o seu próprio dano recebido. Coloridos conforme o tipo de dano.",
+  "modmenu.descriptionTranslation.floatingdamageindicators": "Mostra números flutuantes de dano e cura acima de cada alvo, incluindo o dano que você recebe, coloridos por tipo de dano e totalmente configuráveis. Suporta estilos personalizados para tipos de dano vanilla/mods.",
   "floatingdamageindicators.config.title": "Indicadores de Dano Flutuantes",
   "floatingdamageindicators.config.tab.general": "Geral",
   "floatingdamageindicators.config.show_damage": "Mostrar números de dano",
@@ -27,5 +27,17 @@
   "floatingdamageindicators.config.reset_formats.confirm": "Redefinir",
   "floatingdamageindicators.config.open_config": "Abrir arquivo de configuração",
   "floatingdamageindicators.config.open_config.tooltip": "Edite cores, prefixos e opções por tipo no arquivo de configuração.",
-  "floatingdamageindicators.config.apply": "Aplicar"
+  "floatingdamageindicators.config.apply": "Aplicar",
+  "floatingdamageindicators.config.show_healing": "Mostrar números de cura",
+  "floatingdamageindicators.config.heal_targets": "Alvos de cura",
+  "floatingdamageindicators.config.heal_targets.players": "Jogadores",
+  "floatingdamageindicators.config.heal_targets.all": "Jogadores e criaturas",
+  "floatingdamageindicators.config.heal_targets.self": "Apenas você",
+  "floatingdamageindicators.config.min_heal": "Cura mínima",
+  "floatingdamageindicators.config.min_heal_hint": "Curas abaixo deste valor são ignoradas. Use 0 para mostrar todas.",
+  "floatingdamageindicators.config.type.heal": "Cura",
+  "floatingdamageindicators.config.type.magic": "Dano mágico",
+  "floatingdamageindicators.config.tab.custom": "Personalizado",
+  "floatingdamageindicators.config.open_custom": "Abrir arquivo de estilos personalizados",
+  "floatingdamageindicators.config.open_custom.tooltip": "Atribua a qualquer ID de tipo de dano sua própria cor e prefixo. Funciona com qualquer mod; as alterações são aplicadas sem reiniciar."
 }

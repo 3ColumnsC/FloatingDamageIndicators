@@ -1,5 +1,5 @@
 {
-  "modmenu.descriptionTranslation.floatingdamageindicators": "Dodaje lebdeće brojeve štete iznad svake mete koju pogodiš, kao i vlastitu primljenu štetu. Obojeno prema vrsti štete.",
+  "modmenu.descriptionTranslation.floatingdamageindicators": "Prikazuje lebdeće brojeve štete i liječenja iznad svake mete, uključujući štetu koju sami primate, obojene prema vrsti štete i potpuno prilagodljive. Podržava prilagođene stilove za vanilla/mod vrste štete.",
   "floatingdamageindicators.config.title": "Lebdeći Pokazatelji Štete",
   "floatingdamageindicators.config.tab.general": "Općenito",
   "floatingdamageindicators.config.show_damage": "Prikaži brojeve štete",
@@ -27,5 +27,17 @@
   "floatingdamageindicators.config.reset_formats.confirm": "Vrati",
   "floatingdamageindicators.config.open_config": "Otvori konfiguracijsku datoteku",
   "floatingdamageindicators.config.open_config.tooltip": "Uredi boje, prefikse i opcije po vrsti u konfiguracijskoj datoteci.",
-  "floatingdamageindicators.config.apply": "Primijeni"
+  "floatingdamageindicators.config.apply": "Primijeni",
+  "floatingdamageindicators.config.show_healing": "Prikaži brojeve liječenja",
+  "floatingdamageindicators.config.heal_targets": "Ciljevi liječenja",
+  "floatingdamageindicators.config.heal_targets.players": "Igrači",
+  "floatingdamageindicators.config.heal_targets.all": "Igrači i stvorenja",
+  "floatingdamageindicators.config.heal_targets.self": "Samo ti",
+  "floatingdamageindicators.config.min_heal": "Minimalno liječenje",
+  "floatingdamageindicators.config.min_heal_hint": "Liječenja ispod ove vrijednosti se zanemaruju. Postavite 0 za prikaz svih.",
+  "floatingdamageindicators.config.type.heal": "Liječenje",
+  "floatingdamageindicators.config.type.magic": "Čarobna šteta",
+  "floatingdamageindicators.config.tab.custom": "Prilagođeno",
+  "floatingdamageindicators.config.open_custom": "Otvori datoteku prilagođenih stilova",
+  "floatingdamageindicators.config.open_custom.tooltip": "Dodijeli svakom ID-u vrste štete vlastitu boju i prefiks. Radi sa svakim modom; promjene se primjenjuju bez ponovnog pokretanja."
 }

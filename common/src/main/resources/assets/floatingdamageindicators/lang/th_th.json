@@ -1,5 +1,5 @@
 {
-  "modmenu.descriptionTranslation.floatingdamageindicators": "เพิ่มตัวเลขความเสียหายลอยเหนือเป้าหมายทุกตัวที่คุณโจมตี รวมถึงความเสียหายที่คุณได้รับด้วย ระบายสีตามประเภทความเสียหาย",
+  "modmenu.descriptionTranslation.floatingdamageindicators": "แสดงตัวเลขความเสียหายและการรักษาลอยเหนือทุกเป้าหมาย รวมถึงความเสียหายที่คุณได้รับ ระบายสีตามประเภทความเสียหายและตั้งค่าได้ทั้งหมด รองรับสไตล์กำหนดเองสำหรับประเภทความเสียหายวานิลลา/มอด",
   "floatingdamageindicators.config.title": "ตัวบ่งชี้ความเสียหายลอย",
   "floatingdamageindicators.config.tab.general": "ทั่วไป",
   "floatingdamageindicators.config.show_damage": "แสดงตัวเลขความเสียหาย",
@@ -27,5 +27,17 @@
   "floatingdamageindicators.config.reset_formats.confirm": "รีเซ็ต",
   "floatingdamageindicators.config.open_config": "เปิดไฟล์การตั้งค่า",
   "floatingdamageindicators.config.open_config.tooltip": "แก้ไขสี คำนำหน้า และตัวเลือกตามประเภทในไฟล์การตั้งค่า",
-  "floatingdamageindicators.config.apply": "นำไปใช้"
+  "floatingdamageindicators.config.apply": "นำไปใช้",
+  "floatingdamageindicators.config.show_healing": "แสดงตัวเลขการรักษา",
+  "floatingdamageindicators.config.heal_targets": "เป้าหมายการรักษา",
+  "floatingdamageindicators.config.heal_targets.players": "ผู้เล่น",
+  "floatingdamageindicators.config.heal_targets.all": "ผู้เล่นและม็อบ",
+  "floatingdamageindicators.config.heal_targets.self": "เฉพาะตัวคุณ",
+  "floatingdamageindicators.config.min_heal": "การรักษาขั้นต่ำ",
+  "floatingdamageindicators.config.min_heal_hint": "การรักษาที่ต่ำกว่าค่านี้จะถูกเพิกเฉย ตั้งเป็น 0 เพื่อแสดงทั้งหมด",
+  "floatingdamageindicators.config.type.heal": "การรักษา",
+  "floatingdamageindicators.config.type.magic": "ความเสียหายเวท",
+  "floatingdamageindicators.config.tab.custom": "กำหนดเอง",
+  "floatingdamageindicators.config.open_custom": "เปิดไฟล์สไตล์กำหนดเอง",
+  "floatingdamageindicators.config.open_custom.tooltip": "กำหนดสีและคำนำหน้าของตัวเองให้กับ ID ประเภทความเสียหายใดก็ได้ ใช้ได้กับทุกมอด การเปลี่ยนแปลงมีผลโดยไม่ต้องรีสตาร์ท"
 }

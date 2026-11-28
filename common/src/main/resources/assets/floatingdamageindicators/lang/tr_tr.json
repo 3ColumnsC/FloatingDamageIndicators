@@ -1,5 +1,5 @@
 {
-  "modmenu.descriptionTranslation.floatingdamageindicators": "Vurduğun her hedefin üzerinde uçan hasar sayıları ekler ve kendi aldığın hasarı da gösterir. Hasar türüne göre renklendirilir.",
+  "modmenu.descriptionTranslation.floatingdamageindicators": "Her hedefin üzerinde, aldığın hasar dahil, hasar türüne göre renklendirilmiş ve tamamen yapılandırılabilir yüzen hasar ve iyileştirme sayıları gösterir. Vanilla/mod hasar türleri için özel stilleri destekler.",
   "floatingdamageindicators.config.title": "Uçan Hasar Göstergeleri",
   "floatingdamageindicators.config.tab.general": "Genel",
   "floatingdamageindicators.config.show_damage": "Hasar sayılarını göster",
@@ -27,5 +27,17 @@
   "floatingdamageindicators.config.reset_formats.confirm": "Sıfırla",
   "floatingdamageindicators.config.open_config": "Yapılandırma dosyasını aç",
   "floatingdamageindicators.config.open_config.tooltip": "Yapılandırma dosyasında renkleri, önekleri ve türe göre seçenekleri düzenle.",
-  "floatingdamageindicators.config.apply": "Uygula"
+  "floatingdamageindicators.config.apply": "Uygula",
+  "floatingdamageindicators.config.show_healing": "İyileştirme sayılarını göster",
+  "floatingdamageindicators.config.heal_targets": "İyileştirme hedefleri",
+  "floatingdamageindicators.config.heal_targets.players": "Oyuncular",
+  "floatingdamageindicators.config.heal_targets.all": "Oyuncular ve yaratıklar",
+  "floatingdamageindicators.config.heal_targets.self": "Sadece sen",
+  "floatingdamageindicators.config.min_heal": "Minimum iyileştirme",
+  "floatingdamageindicators.config.min_heal_hint": "Bu değerin altındaki iyileştirmeler yok sayılır. Hepsini göstermek için 0 yapın.",
+  "floatingdamageindicators.config.type.heal": "İyileştirme",
+  "floatingdamageindicators.config.type.magic": "Büyü hasarı",
+  "floatingdamageindicators.config.tab.custom": "Özel",
+  "floatingdamageindicators.config.open_custom": "Özel stiller dosyasını aç",
+  "floatingdamageindicators.config.open_custom.tooltip": "Herhangi bir hasar türü ID'sine kendi rengini ve önekini ata. Her modla çalışır; değişiklikler yeniden başlatmadan uygulanır."
 }
