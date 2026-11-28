@@ -1,5 +1,5 @@
 {
-  "modmenu.descriptionTranslation.floatingdamageindicators": "Fügt schwebende Schadenszahlen über jedem getroffenen Ziel hinzu, sowie deinen eigenen erlittenen Schaden. Nach Schadensart farbcodiert.",
+  "modmenu.descriptionTranslation.floatingdamageindicators": "Zeigt schwebende Schadens- und Heilungszahlen über jedem Ziel an, einschließlich deines eigenen erlittenen Schadens, farbcodiert nach Schadensart und vollständig konfigurierbar. Unterstützt benutzerdefinierte Stile für Vanilla-/Mod-Schadensarten.",
   "floatingdamageindicators.config.title": "Schwebende Schadensanzeigen",
   "floatingdamageindicators.config.tab.general": "Allgemein",
   "floatingdamageindicators.config.show_damage": "Schadenszahlen anzeigen",
@@ -27,5 +27,17 @@
   "floatingdamageindicators.config.reset_formats.confirm": "Zurücksetzen",
   "floatingdamageindicators.config.open_config": "Konfigurationsdatei öffnen",
   "floatingdamageindicators.config.open_config.tooltip": "Farben, Präfixe und Optionen pro Typ in der Konfigurationsdatei bearbeiten.",
-  "floatingdamageindicators.config.apply": "Übernehmen"
+  "floatingdamageindicators.config.apply": "Übernehmen",
+  "floatingdamageindicators.config.show_healing": "Heilungszahlen anzeigen",
+  "floatingdamageindicators.config.heal_targets": "Heilungsziele",
+  "floatingdamageindicators.config.heal_targets.players": "Spieler",
+  "floatingdamageindicators.config.heal_targets.all": "Spieler und Kreaturen",
+  "floatingdamageindicators.config.heal_targets.self": "Nur dich selbst",
+  "floatingdamageindicators.config.min_heal": "Minimale Heilung",
+  "floatingdamageindicators.config.min_heal_hint": "Heilungen unter diesem Wert werden ignoriert. Auf 0 setzen, um alle anzuzeigen.",
+  "floatingdamageindicators.config.type.heal": "Heilung",
+  "floatingdamageindicators.config.type.magic": "Magieschaden",
+  "floatingdamageindicators.config.tab.custom": "Benutzerdefiniert",
+  "floatingdamageindicators.config.open_custom": "Benutzerdefinierte Stildatei öffnen",
+  "floatingdamageindicators.config.open_custom.tooltip": "Weise jeder Schadensart-ID eine eigene Farbe und ein eigenes Präfix zu. Funktioniert mit jeder Mod; Änderungen werden ohne Neustart übernommen."
 }

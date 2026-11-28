@@ -1,5 +1,5 @@
 {
-  "modmenu.descriptionTranslation.floatingdamageindicators": "Lebegő sebzésszámokat ad minden eltalált célpont fölé, valamint a saját elszenvedett sebzésedet is. A sebzéstípus szerint színezve.",
+  "modmenu.descriptionTranslation.floatingdamageindicators": "Lebegő sebzés- és gyógyításszámokat jelenít meg minden célpont felett, beleértve a saját elszenvedett sebzésedet, sebzéstípus szerint színezve és teljesen testreszabhatóan. Egyedi stílusokat támogat vanilla/mod sebzéstípusokhoz.",
   "floatingdamageindicators.config.title": "Lebegő Sebzésjelzők",
   "floatingdamageindicators.config.tab.general": "Általános",
   "floatingdamageindicators.config.show_damage": "Sebzésszámok megjelenítése",
@@ -27,5 +27,17 @@
   "floatingdamageindicators.config.reset_formats.confirm": "Visszaállítás",
   "floatingdamageindicators.config.open_config": "Konfigurációs fájl megnyitása",
   "floatingdamageindicators.config.open_config.tooltip": "Színek, előtagok és típusonkénti opciók szerkesztése a konfigurációs fájlban.",
-  "floatingdamageindicators.config.apply": "Alkalmaz"
+  "floatingdamageindicators.config.apply": "Alkalmaz",
+  "floatingdamageindicators.config.show_healing": "Gyógyítási számok megjelenítése",
+  "floatingdamageindicators.config.heal_targets": "Gyógyítási célpontok",
+  "floatingdamageindicators.config.heal_targets.players": "Játékosok",
+  "floatingdamageindicators.config.heal_targets.all": "Játékosok és lények",
+  "floatingdamageindicators.config.heal_targets.self": "Csak te magad",
+  "floatingdamageindicators.config.min_heal": "Minimális gyógyítás",
+  "floatingdamageindicators.config.min_heal_hint": "Az ennél kisebb gyógyítások figyelmen kívül maradnak. Állítsd 0-ra az összes megjelenítéséhez.",
+  "floatingdamageindicators.config.type.heal": "Gyógyítás",
+  "floatingdamageindicators.config.type.magic": "Mágikus sebzés",
+  "floatingdamageindicators.config.tab.custom": "Egyéni",
+  "floatingdamageindicators.config.open_custom": "Egyéni stílusfájl megnyitása",
+  "floatingdamageindicators.config.open_custom.tooltip": "Rendelj saját színt és előtagot bármely sebzéstípus-azonosítóhoz. Bármely moddal működik; a változások újraindítás nélkül életbe lépnek."
 }

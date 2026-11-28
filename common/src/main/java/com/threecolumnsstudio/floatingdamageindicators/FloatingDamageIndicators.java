@@ -15,7 +15,7 @@ public final class FloatingDamageIndicators {
 
     @FunctionalInterface
     public interface DamagePacketSender {
-        void send(ServerPlayer player, Vec3 pos, float damage, DamageType type);
+        void send(ServerPlayer player, Vec3 pos, float damage, DamageType type, String damageTypeId);
     }
 
     public static volatile DamagePacketSender DAMAGE_PACKET_SENDER;
