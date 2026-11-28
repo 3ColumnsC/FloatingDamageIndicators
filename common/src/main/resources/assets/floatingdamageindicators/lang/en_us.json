@@ -1,5 +1,5 @@
 {
-  "modmenu.descriptionTranslation.floatingdamageindicators": "Adds floating damage numbers above every target you hit, and your own incoming damage too. Color-coded by damage type.",
+  "modmenu.descriptionTranslation.floatingdamageindicators": "Floating damage and healing numbers above every target, including your own incoming damage, color-coded by damage type and fully configurable. Supports custom styles for vanilla/modded damage types.",
   "floatingdamageindicators.config.title": "Floating Damage Indicators",
   "floatingdamageindicators.config.tab.general": "General",
   "floatingdamageindicators.config.show_damage": "Show damage numbers",
@@ -27,5 +27,17 @@
   "floatingdamageindicators.config.reset_formats.confirm": "Reset",
   "floatingdamageindicators.config.open_config": "Open config file",
   "floatingdamageindicators.config.open_config.tooltip": "Edit colors, prefixes and per-type options in the config file.",
-  "floatingdamageindicators.config.apply": "Apply"
+  "floatingdamageindicators.config.apply": "Apply",
+  "floatingdamageindicators.config.show_healing": "Show healing numbers",
+  "floatingdamageindicators.config.heal_targets": "Healing targets",
+  "floatingdamageindicators.config.heal_targets.players": "Players",
+  "floatingdamageindicators.config.heal_targets.all": "Players and mobs",
+  "floatingdamageindicators.config.heal_targets.self": "Only yourself",
+  "floatingdamageindicators.config.min_heal": "Minimum heal",
+  "floatingdamageindicators.config.min_heal_hint": "Heals below this amount are ignored. Set to 0 to show everything.",
+  "floatingdamageindicators.config.type.heal": "Healing",
+  "floatingdamageindicators.config.type.magic": "Magic damage",
+  "floatingdamageindicators.config.tab.custom": "Custom",
+  "floatingdamageindicators.config.open_custom": "Open custom styles file",
+  "floatingdamageindicators.config.open_custom.tooltip": "Map any damage type ID to its own color and prefix. Works with any mod; changes apply without restarting."
 }

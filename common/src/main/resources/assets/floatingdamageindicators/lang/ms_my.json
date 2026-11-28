@@ -1,5 +1,5 @@
 {
-  "modmenu.descriptionTranslation.floatingdamageindicators": "Menambah nombor kerosakan terapung di atas setiap sasaran yang anda pukul, serta kerosakan yang anda terima. Diwarnakan mengikut jenis kerosakan.",
+  "modmenu.descriptionTranslation.floatingdamageindicators": "Memaparkan nombor kerosakan dan penyembuhan terapung di atas setiap sasaran, termasuk kerosakan yang anda terima, diwarnakan mengikut jenis kerosakan dan boleh dikonfigurasikan sepenuhnya. Menyokong gaya tersuai untuk jenis kerosakan vanilla/mod.",
   "floatingdamageindicators.config.title": "Penunjuk Kerosakan Terapung",
   "floatingdamageindicators.config.tab.general": "Umum",
   "floatingdamageindicators.config.show_damage": "Tunjuk nombor kerosakan",
@@ -27,5 +27,17 @@
   "floatingdamageindicators.config.reset_formats.confirm": "Tetapkan semula",
   "floatingdamageindicators.config.open_config": "Buka fail konfigurasi",
   "floatingdamageindicators.config.open_config.tooltip": "Edit warna, awalan dan pilihan mengikut jenis dalam fail konfigurasi.",
-  "floatingdamageindicators.config.apply": "Guna"
+  "floatingdamageindicators.config.apply": "Guna",
+  "floatingdamageindicators.config.show_healing": "Tunjukkan nombor penyembuhan",
+  "floatingdamageindicators.config.heal_targets": "Sasaran penyembuhan",
+  "floatingdamageindicators.config.heal_targets.players": "Pemain",
+  "floatingdamageindicators.config.heal_targets.all": "Pemain dan makhluk",
+  "floatingdamageindicators.config.heal_targets.self": "Hanya anda",
+  "floatingdamageindicators.config.min_heal": "Penyembuhan minimum",
+  "floatingdamageindicators.config.min_heal_hint": "Penyembuhan di bawah nilai ini diabaikan. Tetapkan kepada 0 untuk menunjukkan semua.",
+  "floatingdamageindicators.config.type.heal": "Penyembuhan",
+  "floatingdamageindicators.config.type.magic": "Kerosakan sihir",
+  "floatingdamageindicators.config.tab.custom": "Tersuai",
+  "floatingdamageindicators.config.open_custom": "Buka fail gaya tersuai",
+  "floatingdamageindicators.config.open_custom.tooltip": "Tetapkan warna dan awalan sendiri untuk mana-mana ID jenis kerosakan. Berfungsi dengan mana-mana mod; perubahan digunakan tanpa memulakan semula."
 }

@@ -1,5 +1,5 @@
 {
-  "modmenu.descriptionTranslation.floatingdamageindicators": "Prideda plaukiojančius žalos skaičius virš kiekvieno pataikyto taikinio, taip pat ir pačiam patirtą žalą. Spalvuota pagal žalos tipą.",
+  "modmenu.descriptionTranslation.floatingdamageindicators": "Rodo plaukiojančius žalos ir gydymo skaičius virš kiekvieno taikinio, įskaitant tau padarytą žalą, spalvotus pagal žalos tipą ir visiškai konfigūruojamus. Palaiko pasirinktinius stilius vanilla/modų žalos tipams.",
   "floatingdamageindicators.config.title": "Plaukiojantys Žalos Indikatoriai",
   "floatingdamageindicators.config.tab.general": "Bendra",
   "floatingdamageindicators.config.show_damage": "Rodyti žalos skaičius",
@@ -27,5 +27,17 @@
   "floatingdamageindicators.config.reset_formats.confirm": "Atkurti",
   "floatingdamageindicators.config.open_config": "Atidaryti konfigūracijos failą",
   "floatingdamageindicators.config.open_config.tooltip": "Redaguokite spalvas, priešdėlius ir tipų parinktis konfigūracijos faile.",
-  "floatingdamageindicators.config.apply": "Taikyti"
+  "floatingdamageindicators.config.apply": "Taikyti",
+  "floatingdamageindicators.config.show_healing": "Rodyti gydymo skaičius",
+  "floatingdamageindicators.config.heal_targets": "Gydymo taikiniai",
+  "floatingdamageindicators.config.heal_targets.players": "Žaidėjai",
+  "floatingdamageindicators.config.heal_targets.all": "Žaidėjai ir padarai",
+  "floatingdamageindicators.config.heal_targets.self": "Tik tu pats",
+  "floatingdamageindicators.config.min_heal": "Minimalus gydymas",
+  "floatingdamageindicators.config.min_heal_hint": "Gydymas, mažesnis už šią reikšmę, ignoruojamas. Nustatykite 0, kad rodytumėte viską.",
+  "floatingdamageindicators.config.type.heal": "Gydymas",
+  "floatingdamageindicators.config.type.magic": "Magiška žala",
+  "floatingdamageindicators.config.tab.custom": "Tinkinta",
+  "floatingdamageindicators.config.open_custom": "Atidaryti tinkintų stilių failą",
+  "floatingdamageindicators.config.open_custom.tooltip": "Priskirk bet kuriam žalos tipo ID savo spalvą ir priešdėlį. Veikia su bet kuriuo modu; pakeitimai taikomi be perkrovimo."
 }

@@ -1,5 +1,5 @@
 {
-  "modmenu.descriptionTranslation.floatingdamageindicators": "Thêm các con số sát thương bay lơ lửng trên mỗi mục tiêu bạn đánh trúng, cùng với sát thương bạn nhận vào. Được tô màu theo loại sát thương.",
+  "modmenu.descriptionTranslation.floatingdamageindicators": "Hiển thị con số sát thương và hồi máu bay lên trên mỗi mục tiêu, bao gồm sát thương bạn nhận vào, được tô màu theo loại sát thương và có thể cấu hình hoàn toàn. Hỗ trợ kiểu tùy chỉnh cho các loại sát thương vanilla/mod.",
   "floatingdamageindicators.config.title": "Chỉ Báo Sát Thương Bay",
   "floatingdamageindicators.config.tab.general": "Chung",
   "floatingdamageindicators.config.show_damage": "Hiện con số sát thương",
@@ -27,5 +27,17 @@
   "floatingdamageindicators.config.reset_formats.confirm": "Đặt lại",
   "floatingdamageindicators.config.open_config": "Mở tệp cấu hình",
   "floatingdamageindicators.config.open_config.tooltip": "Chỉnh sửa màu sắc, tiền tố và tùy chọn theo loại trong tệp cấu hình.",
-  "floatingdamageindicators.config.apply": "Áp dụng"
+  "floatingdamageindicators.config.apply": "Áp dụng",
+  "floatingdamageindicators.config.show_healing": "Hiện con số hồi máu",
+  "floatingdamageindicators.config.heal_targets": "Mục tiêu hồi máu",
+  "floatingdamageindicators.config.heal_targets.players": "Người chơi",
+  "floatingdamageindicators.config.heal_targets.all": "Người chơi và sinh vật",
+  "floatingdamageindicators.config.heal_targets.self": "Chỉ bản thân bạn",
+  "floatingdamageindicators.config.min_heal": "Hồi máu tối thiểu",
+  "floatingdamageindicators.config.min_heal_hint": "Các lượng hồi máu dưới giá trị này sẽ bị bỏ qua. Đặt thành 0 để hiển thị tất cả.",
+  "floatingdamageindicators.config.type.heal": "Hồi máu",
+  "floatingdamageindicators.config.type.magic": "Sát thương phép",
+  "floatingdamageindicators.config.tab.custom": "Tùy chỉnh",
+  "floatingdamageindicators.config.open_custom": "Mở tệp kiểu tùy chỉnh",
+  "floatingdamageindicators.config.open_custom.tooltip": "Gán màu sắc và tiền tố riêng cho bất kỳ ID loại sát thương nào. Hoạt động với mọi mod; thay đổi được áp dụng mà không cần khởi động lại."
 }

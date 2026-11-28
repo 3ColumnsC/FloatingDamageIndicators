@@ -1,5 +1,5 @@
 {
-  "modmenu.descriptionTranslation.floatingdamageindicators": "Adaugă numere de daune plutitoare deasupra fiecărei ținte pe care o lovești, precum și daunele tale primite. Colorate în funcție de tipul de daune.",
+  "modmenu.descriptionTranslation.floatingdamageindicators": "Afișează numere flotante de daune și vindecare deasupra fiecărui țintă, inclusiv daunele pe care le primești, colorate după tipul de daună și complet configurabile. Suportă stiluri personalizate pentru tipuri de daune vanilla/moduri.",
   "floatingdamageindicators.config.title": "Indicatori de Daune Plutitoare",
   "floatingdamageindicators.config.tab.general": "General",
   "floatingdamageindicators.config.show_damage": "Arată numerele de daune",
@@ -27,5 +27,17 @@
   "floatingdamageindicators.config.reset_formats.confirm": "Resetează",
   "floatingdamageindicators.config.open_config": "Deschide fișierul de configurare",
   "floatingdamageindicators.config.open_config.tooltip": "Editează culorile, prefixele și opțiunile pe tip în fișierul de configurare.",
-  "floatingdamageindicators.config.apply": "Aplică"
+  "floatingdamageindicators.config.apply": "Aplică",
+  "floatingdamageindicators.config.show_healing": "Afișează numerele de vindecare",
+  "floatingdamageindicators.config.heal_targets": "Ținte de vindecare",
+  "floatingdamageindicators.config.heal_targets.players": "Jucători",
+  "floatingdamageindicators.config.heal_targets.all": "Jucători și creaturi",
+  "floatingdamageindicators.config.heal_targets.self": "Doar tu însuți",
+  "floatingdamageindicators.config.min_heal": "Vindecare minimă",
+  "floatingdamageindicators.config.min_heal_hint": "Vindecările sub această valoare sunt ignorate. Setează 0 pentru a le afișa pe toate.",
+  "floatingdamageindicators.config.type.heal": "Vindecare",
+  "floatingdamageindicators.config.type.magic": "Daune magice",
+  "floatingdamageindicators.config.tab.custom": "Personalizat",
+  "floatingdamageindicators.config.open_custom": "Deschide fișierul de stiluri personalizate",
+  "floatingdamageindicators.config.open_custom.tooltip": "Atribuie oricărui ID de tip de daună propria culoare și prefix. Funcționează cu orice mod; modificările se aplică fără repornire."
 }

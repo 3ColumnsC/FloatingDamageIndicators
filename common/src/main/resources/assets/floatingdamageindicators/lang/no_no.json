@@ -1,5 +1,5 @@
 {
-  "modmenu.descriptionTranslation.floatingdamageindicators": "Legger til svevende skadetall over hvert mål du treffer, samt din egen mottatte skade. Fargekodet etter skadetype.",
+  "modmenu.descriptionTranslation.floatingdamageindicators": "Viser flytende skade- og helingstall over hvert mål, inkludert skaden du selv tar, fargekodet etter skadetype og fullt tilpassbare. Støtter egendefinerte stiler for vanilla-/mod-skadetyper.",
   "floatingdamageindicators.config.title": "Svevende Skadeindikatorer",
   "floatingdamageindicators.config.tab.general": "Generelt",
   "floatingdamageindicators.config.show_damage": "Vis skadetall",
@@ -27,5 +27,17 @@
   "floatingdamageindicators.config.reset_formats.confirm": "Tilbakestill",
   "floatingdamageindicators.config.open_config": "Åpne konfigurasjonsfil",
   "floatingdamageindicators.config.open_config.tooltip": "Rediger farger, prefikser og innstillinger per type i konfigurasjonsfilen.",
-  "floatingdamageindicators.config.apply": "Bruk"
+  "floatingdamageindicators.config.apply": "Bruk",
+  "floatingdamageindicators.config.show_healing": "Vis helingstall",
+  "floatingdamageindicators.config.heal_targets": "Helingsmål",
+  "floatingdamageindicators.config.heal_targets.players": "Spillere",
+  "floatingdamageindicators.config.heal_targets.all": "Spillere og skapninger",
+  "floatingdamageindicators.config.heal_targets.self": "Bare deg selv",
+  "floatingdamageindicators.config.min_heal": "Minste heling",
+  "floatingdamageindicators.config.min_heal_hint": "Helinger under denne verdien ignoreres. Sett til 0 for å vise alt.",
+  "floatingdamageindicators.config.type.heal": "Heling",
+  "floatingdamageindicators.config.type.magic": "Magisk skade",
+  "floatingdamageindicators.config.tab.custom": "Egendefinert",
+  "floatingdamageindicators.config.open_custom": "Åpne egendefinert stilfil",
+  "floatingdamageindicators.config.open_custom.tooltip": "Gi hvilken som helst skadetype-ID sin egen farge og prefiks. Fungerer med alle mods; endringer brukes uten omstart."
 }

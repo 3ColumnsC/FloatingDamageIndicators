@@ -24,6 +24,7 @@ public final class DamageNotifier {
 
         Entity attacker = source.getEntity();
         long gameTime = level.getGameTime();
+        String sourceId = DamageClassification.typeId(source);
 
         if (attacker instanceof ServerPlayer attackerPlayer) {
             ServerDamageTracker.track(target.getUUID(), attackerPlayer.getUUID(), gameTime);
@@ -38,7 +39,7 @@ public final class DamageNotifier {
                 type = DamageClassification.classifyDirect(source, attackerPlayer);
             }
 
-            FloatingDamageIndicators.DAMAGE_PACKET_SENDER.send(attackerPlayer, pos, actual, type);
+            FloatingDamageIndicators.DAMAGE_PACKET_SENDER.send(attackerPlayer, pos, actual, type, sourceId);
             return;
         }
 
@@ -47,16 +48,23 @@ public final class DamageNotifier {
 
             Vec3 pos = target.position().add(0, target.getBbHeight() * 0.85, 0);
 
-            FloatingDamageIndicators.DAMAGE_PACKET_SENDER.send(targetPlayer, pos, actual, DamageType.RECEIVING);
+            FloatingDamageIndicators.DAMAGE_PACKET_SENDER.send(targetPlayer, pos, actual, DamageType.RECEIVING, sourceId);
             return;
         }
 
         DamageType dmgType = DamageClassification.classifyDamage(source);
+        if (dmgType == DamageType.MAGIC
+                && source.getDirectEntity() == null
+                && target.hasEffect(MobEffects.POISON)
+                && actual <= 1.0f) {
+            dmgType = DamageType.POISON;
+        }
         boolean isFire = dmgType == DamageType.FIRE;
         boolean isPoison = dmgType == DamageType.POISON;
         boolean isWither = dmgType == DamageType.WITHER;
+        boolean isMagic = dmgType == DamageType.MAGIC;
 
-        if (!isFire && !isPoison && !isWither) return;
+        if (!isFire && !isPoison && !isWither && !isMagic) return;
 
         UUID targetUUID = target.getUUID();
 
@@ -75,7 +83,7 @@ public final class DamageNotifier {
         ServerPlayer trackingPlayer = level.getServer().getPlayerList().getPlayer(playerUuid);
         if (trackingPlayer == null) return;
 
-        FloatingDamageIndicators.DAMAGE_PACKET_SENDER.send(trackingPlayer, effectPosition(target, dmgType), actual, dmgType);
+        FloatingDamageIndicators.DAMAGE_PACKET_SENDER.send(trackingPlayer, effectPosition(target, dmgType), actual, dmgType, sourceId);
     }
 
     private static Vec3 effectPosition(LivingEntity target, DamageType type) {

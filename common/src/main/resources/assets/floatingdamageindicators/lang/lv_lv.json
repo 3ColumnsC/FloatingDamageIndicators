@@ -1,5 +1,5 @@
 {
-  "modmenu.descriptionTranslation.floatingdamageindicators": "Pievieno peldošus bojājumu skaitļus virs katra trāpītā mērķa, kā arī tavus paša saņemtos bojājumus. Iekrāsoti pēc bojājumu veida.",
+  "modmenu.descriptionTranslation.floatingdamageindicators": "Rāda peldošus bojājumu un dziedināšanas skaitļus virs katra mērķa, tostarp saņemto bojājumu, krāsotus pēc bojājuma tipa un pilnībā pielāgojamus. Atbalsta pielāgotus stilus vanilla/mod bojājumu tipiem.",
   "floatingdamageindicators.config.title": "Peldošie Bojājumu Indikatori",
   "floatingdamageindicators.config.tab.general": "Vispārīgi",
   "floatingdamageindicators.config.show_damage": "Rādīt bojājumu skaitļus",
@@ -27,5 +27,17 @@
   "floatingdamageindicators.config.reset_formats.confirm": "Atiestatīt",
   "floatingdamageindicators.config.open_config": "Atvērt konfigurācijas failu",
   "floatingdamageindicators.config.open_config.tooltip": "Rediģē krāsas, prefiksus un opcijas pa veidiem konfigurācijas failā.",
-  "floatingdamageindicators.config.apply": "Lietot"
+  "floatingdamageindicators.config.apply": "Lietot",
+  "floatingdamageindicators.config.show_healing": "Rādīt dziedināšanas skaitļus",
+  "floatingdamageindicators.config.heal_targets": "Dziedināšanas mērķi",
+  "floatingdamageindicators.config.heal_targets.players": "Spēlētāji",
+  "floatingdamageindicators.config.heal_targets.all": "Spēlētāji un būtnes",
+  "floatingdamageindicators.config.heal_targets.self": "Tikai tu pats",
+  "floatingdamageindicators.config.min_heal": "Minimālā dziedināšana",
+  "floatingdamageindicators.config.min_heal_hint": "Dziedināšanas, kas mazākas par šo vērtību, tiek ignorētas. Iestatiet 0, lai rādītu visas.",
+  "floatingdamageindicators.config.type.heal": "Dziedināšana",
+  "floatingdamageindicators.config.type.magic": "Maģisks bojājums",
+  "floatingdamageindicators.config.tab.custom": "Pielāgots",
+  "floatingdamageindicators.config.open_custom": "Atvērt pielāgoto stilu failu",
+  "floatingdamageindicators.config.open_custom.tooltip": "Piešķir jebkuram bojājuma tipa ID savu krāsu un prefiksu. Darbojas ar jebkuru modu; izmaiņas tiek piemērotas bez restartēšanas."
 }
