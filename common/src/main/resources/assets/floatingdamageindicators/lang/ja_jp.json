@@ -1,5 +1,5 @@
 {
-  "modmenu.descriptionTranslation.floatingdamageindicators": "攻撃したすべての対象の上に浮かぶダメージ数値を表示し、自分が受けたダメージも表示します。ダメージの種類ごとに色分けされます。",
+  "modmenu.descriptionTranslation.floatingdamageindicators": "すべての対象の上に、自分が受けるダメージを含むダメージと回復の数値を表示します。ダメージの種類ごとに色分けされ、完全に設定可能です。バニラ/Modのダメージタイプ向けのカスタムスタイルをサポートします。",
   "floatingdamageindicators.config.title": "フローティングダメージ表示",
   "floatingdamageindicators.config.tab.general": "一般",
   "floatingdamageindicators.config.show_damage": "ダメージ数値を表示",
@@ -27,5 +27,17 @@
   "floatingdamageindicators.config.reset_formats.confirm": "リセット",
   "floatingdamageindicators.config.open_config": "設定ファイルを開く",
   "floatingdamageindicators.config.open_config.tooltip": "設定ファイルで色、接頭辞、種類ごとのオプションを編集できます。",
-  "floatingdamageindicators.config.apply": "適用"
+  "floatingdamageindicators.config.apply": "適用",
+  "floatingdamageindicators.config.show_healing": "回復数値を表示",
+  "floatingdamageindicators.config.heal_targets": "回復の対象",
+  "floatingdamageindicators.config.heal_targets.players": "プレイヤー",
+  "floatingdamageindicators.config.heal_targets.all": "プレイヤーとモブ",
+  "floatingdamageindicators.config.heal_targets.self": "自分のみ",
+  "floatingdamageindicators.config.min_heal": "最小回復量",
+  "floatingdamageindicators.config.min_heal_hint": "この値未満の回復は無視されます。すべて表示するには 0 に設定します。",
+  "floatingdamageindicators.config.type.heal": "回復",
+  "floatingdamageindicators.config.type.magic": "魔法ダメージ",
+  "floatingdamageindicators.config.tab.custom": "カスタム",
+  "floatingdamageindicators.config.open_custom": "カスタムスタイルファイルを開く",
+  "floatingdamageindicators.config.open_custom.tooltip": "任意のダメージタイプIDに独自の色と接頭辞を設定します。どのMODでも動作し、変更は再起動なしで適用されます。"
 }

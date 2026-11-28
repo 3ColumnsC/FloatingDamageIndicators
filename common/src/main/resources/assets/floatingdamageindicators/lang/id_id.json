@@ -1,5 +1,5 @@
 {
-  "modmenu.descriptionTranslation.floatingdamageindicators": "Menambahkan angka kerusakan melayang di atas setiap target yang kamu serang, serta kerusakan yang kamu terima. Diwarnai sesuai jenis kerusakan.",
+  "modmenu.descriptionTranslation.floatingdamageindicators": "Menampilkan angka kerusakan dan penyembuhan melayang di atas setiap target, termasuk kerusakan yang kamu terima, diwarnai berdasarkan jenis kerusakan dan sepenuhnya dapat dikonfigurasi. Mendukung gaya khusus untuk jenis kerusakan vanilla/mod.",
   "floatingdamageindicators.config.title": "Indikator Kerusakan Melayang",
   "floatingdamageindicators.config.tab.general": "Umum",
   "floatingdamageindicators.config.show_damage": "Tampilkan angka kerusakan",
@@ -27,5 +27,17 @@
   "floatingdamageindicators.config.reset_formats.confirm": "Setel ulang",
   "floatingdamageindicators.config.open_config": "Buka file konfigurasi",
   "floatingdamageindicators.config.open_config.tooltip": "Edit warna, awalan, dan opsi per jenis di file konfigurasi.",
-  "floatingdamageindicators.config.apply": "Terapkan"
+  "floatingdamageindicators.config.apply": "Terapkan",
+  "floatingdamageindicators.config.show_healing": "Tampilkan angka penyembuhan",
+  "floatingdamageindicators.config.heal_targets": "Target penyembuhan",
+  "floatingdamageindicators.config.heal_targets.players": "Pemain",
+  "floatingdamageindicators.config.heal_targets.all": "Pemain dan makhluk",
+  "floatingdamageindicators.config.heal_targets.self": "Hanya dirimu",
+  "floatingdamageindicators.config.min_heal": "Penyembuhan minimum",
+  "floatingdamageindicators.config.min_heal_hint": "Penyembuhan di bawah nilai ini diabaikan. Atur ke 0 untuk menampilkan semua.",
+  "floatingdamageindicators.config.type.heal": "Penyembuhan",
+  "floatingdamageindicators.config.type.magic": "Kerusakan sihir",
+  "floatingdamageindicators.config.tab.custom": "Khusus",
+  "floatingdamageindicators.config.open_custom": "Buka berkas gaya khusus",
+  "floatingdamageindicators.config.open_custom.tooltip": "Tetapkan warna dan awalan sendiri untuk ID jenis kerusakan apa pun. Bekerja dengan mod apa pun; perubahan diterapkan tanpa memulai ulang."
 }

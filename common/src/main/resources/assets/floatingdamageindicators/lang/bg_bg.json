@@ -1,5 +1,5 @@
 {
-  "modmenu.descriptionTranslation.floatingdamageindicators": "Добавя плаващи числа за щети над всяка цел, която удариш, както и собствените ти получени щети. Оцветени според типа щети.",
+  "modmenu.descriptionTranslation.floatingdamageindicators": "Показва плаващи числа за щети и лечение над всяка цел, включително получаваните от теб щети, оцветени според типа щета и напълно конфигурируеми. Поддържа персонализирани стилове за vanilla/мод типове щети.",
   "floatingdamageindicators.config.title": "Плаващи Индикатори за Щети",
   "floatingdamageindicators.config.tab.general": "Общи",
   "floatingdamageindicators.config.show_damage": "Показвай числата за щети",
@@ -27,5 +27,17 @@
   "floatingdamageindicators.config.reset_formats.confirm": "Нулиране",
   "floatingdamageindicators.config.open_config": "Отвори конфигурационния файл",
   "floatingdamageindicators.config.open_config.tooltip": "Редактирай цветове, префикси и опции по тип в конфигурационния файл.",
-  "floatingdamageindicators.config.apply": "Приложи"
+  "floatingdamageindicators.config.apply": "Приложи",
+  "floatingdamageindicators.config.show_healing": "Показване на числата за лечение",
+  "floatingdamageindicators.config.heal_targets": "Цели на лечението",
+  "floatingdamageindicators.config.heal_targets.players": "Играчи",
+  "floatingdamageindicators.config.heal_targets.all": "Играчи и същества",
+  "floatingdamageindicators.config.heal_targets.self": "Само ти",
+  "floatingdamageindicators.config.min_heal": "Минимално лечение",
+  "floatingdamageindicators.config.min_heal_hint": "Леченията под тази стойност се игнорират. Задайте 0, за да показвате всичко.",
+  "floatingdamageindicators.config.type.heal": "Лечение",
+  "floatingdamageindicators.config.type.magic": "Магическа щета",
+  "floatingdamageindicators.config.tab.custom": "Персонализиран",
+  "floatingdamageindicators.config.open_custom": "Отвори файла с персонализирани стилове",
+  "floatingdamageindicators.config.open_custom.tooltip": "Задай собствен цвят и префикс на всеки ID на тип щети. Работи с всеки мод; промените се прилагат без рестартиране."
 }

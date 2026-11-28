@@ -1,5 +1,5 @@
 {
-  "modmenu.descriptionTranslation.floatingdamageindicators": "Добавляет всплывающие числа урона над каждой целью, по которой вы попадаете, а также ваш собственный полученный урон. Цвета зависят от типа урона.",
+  "modmenu.descriptionTranslation.floatingdamageindicators": "Показывает всплывающие числа урона и лечения над каждой целью, включая получаемый вами урон, с цветовой кодировкой по типу урона и полной настройкой. Поддерживает пользовательские стили для ванильных/модовых типов урона.",
   "floatingdamageindicators.config.title": "Всплывающие Индикаторы Урона",
   "floatingdamageindicators.config.tab.general": "Общие",
   "floatingdamageindicators.config.show_damage": "Показывать числа урона",
@@ -27,5 +27,17 @@
   "floatingdamageindicators.config.reset_formats.confirm": "Сбросить",
   "floatingdamageindicators.config.open_config": "Открыть файл конфигурации",
   "floatingdamageindicators.config.open_config.tooltip": "Изменяйте цвета, префиксы и параметры по типам в файле конфигурации.",
-  "floatingdamageindicators.config.apply": "Применить"
+  "floatingdamageindicators.config.apply": "Применить",
+  "floatingdamageindicators.config.show_healing": "Показывать числа лечения",
+  "floatingdamageindicators.config.heal_targets": "Цели лечения",
+  "floatingdamageindicators.config.heal_targets.players": "Игроки",
+  "floatingdamageindicators.config.heal_targets.all": "Игроки и существа",
+  "floatingdamageindicators.config.heal_targets.self": "Только ты",
+  "floatingdamageindicators.config.min_heal": "Минимальное лечение",
+  "floatingdamageindicators.config.min_heal_hint": "Лечение ниже этого значения игнорируется. Установите 0, чтобы показывать всё.",
+  "floatingdamageindicators.config.type.heal": "Лечение",
+  "floatingdamageindicators.config.type.magic": "Магический урон",
+  "floatingdamageindicators.config.tab.custom": "Пользовательский",
+  "floatingdamageindicators.config.open_custom": "Открыть файл пользовательских стилей",
+  "floatingdamageindicators.config.open_custom.tooltip": "Назначьте любому ID типа урона свой цвет и префикс. Работает с любым модом; изменения применяются без перезапуска."
 }

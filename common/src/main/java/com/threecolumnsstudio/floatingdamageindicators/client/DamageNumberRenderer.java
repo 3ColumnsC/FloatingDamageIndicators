@@ -32,7 +32,7 @@ public class DamageNumberRenderer {
         ServerDamageData data;
         while ((data = ServerDamageData.QUEUE.poll()) != null) {
             if (!ModConfig.get().getEffectiveFormat(data.type()).enabled) continue;
-            add(new DamageNumberEntry(data.position(), data.damage(), data.type()));
+            add(new DamageNumberEntry(data.position(), data.damage(), data.type(), data.damageTypeId()));
         }
         entries.removeIf(DamageNumberEntry::isExpired);
         for (DamageNumberEntry entry : entries) {
@@ -63,7 +63,7 @@ public class DamageNumberRenderer {
             poseStack.mulPose(cameraRotation);
             poseStack.scale(SCALE, -SCALE, SCALE);
 
-            int argb = DamageClassifier.getColor(entry.type);
+            int argb = DamageClassifier.getColor(entry.type, entry.styleId);
             int alphaInt = Math.max(0, Math.min(255, (int) (alpha * 255)));
             int color = (alphaInt << 24) | (argb & 0x00FFFFFF);
 

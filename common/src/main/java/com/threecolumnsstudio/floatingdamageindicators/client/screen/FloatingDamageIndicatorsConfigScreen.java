@@ -3,6 +3,7 @@ package com.threecolumnsstudio.floatingdamageindicators.client.screen;
 import java.nio.file.Path;
 import java.util.function.Consumer;
 
+import com.threecolumnsstudio.floatingdamageindicators.CustomDamageTypeStyles;
 import com.threecolumnsstudio.floatingdamageindicators.DamageType;
 import com.threecolumnsstudio.floatingdamageindicators.FloatingDamageIndicators;
 import com.threecolumnsstudio.floatingdamageindicators.ModConfig;
@@ -46,6 +47,7 @@ public final class FloatingDamageIndicatorsConfigScreen extends Screen {
 
     private boolean showDamage;
     private boolean showReceivedDamage;
+    private boolean showHealing;
 
     public FloatingDamageIndicatorsConfigScreen(Screen parent) {
         this(parent, 0);
@@ -68,17 +70,20 @@ public final class FloatingDamageIndicatorsConfigScreen extends Screen {
         ModConfig config = ModConfig.get();
         this.showDamage = config.showDamage;
         this.showReceivedDamage = config.showReceivedDamage;
+        this.showHealing = config.showHealing;
     }
 
     @Override
     protected void init() {
         ScrollableLayout generalTab = new ScrollableLayout(this.minecraft, buildGeneralContent(), INITIAL_SCROLL_HEIGHT);
         ScrollableLayout formatsTab = new ScrollableLayout(this.minecraft, buildFormatsContent(), INITIAL_SCROLL_HEIGHT);
+        ScrollableLayout customTab = new ScrollableLayout(this.minecraft, buildCustomContent(), INITIAL_SCROLL_HEIGHT);
 
         this.tabNavigationBar = TabNavigationBar.builder(this.tabManager, this.width)
             .addTabs(
                 new ScrollConfigTab(Component.translatable("floatingdamageindicators.config.tab.general"), generalTab),
-                new ScrollConfigTab(Component.translatable("floatingdamageindicators.config.tab.formats"), formatsTab)
+                new ScrollConfigTab(Component.translatable("floatingdamageindicators.config.tab.formats"), formatsTab),
+                new ScrollConfigTab(Component.translatable("floatingdamageindicators.config.tab.custom"), customTab)
             )
             .build();
         this.addRenderableWidget(this.tabNavigationBar);
@@ -92,7 +97,7 @@ public final class FloatingDamageIndicatorsConfigScreen extends Screen {
             .build());
 
         this.layout.visitWidgets(this::addRenderableWidget);
-        this.tabNavigationBar.selectTab(Math.max(0, Math.min(this.initialTab, 1)), false);
+        this.tabNavigationBar.selectTab(Math.max(0, Math.min(this.initialTab, 2)), false);
         this.repositionElements();
     }
 
@@ -108,6 +113,8 @@ public final class FloatingDamageIndicatorsConfigScreen extends Screen {
             value -> this.showDamage = value, widgetWidth, serverSide));
         rows.addChild(toggle("floatingdamageindicators.config.show_received_damage", this.showReceivedDamage,
             value -> this.showReceivedDamage = value, widgetWidth, serverSide));
+        rows.addChild(toggle("floatingdamageindicators.config.show_healing", this.showHealing,
+            value -> this.showHealing = value, widgetWidth, serverSide));
         rows.addChild(Button.builder(Component.translatable("floatingdamageindicators.config.open_config"),
                 button -> openConfigFile())
             .width(widgetWidth)
@@ -136,6 +143,20 @@ public final class FloatingDamageIndicatorsConfigScreen extends Screen {
         return grid;
     }
 
+    private GridLayout buildCustomContent() {
+        GridLayout grid = new GridLayout();
+        grid.columnSpacing(COLUMN_SPACING).rowSpacing(ROW_SPACING);
+
+        GridLayout.RowHelper rows = grid.createRowHelper(1);
+        rows.addChild(Button.builder(Component.translatable("floatingdamageindicators.config.open_custom"),
+                button -> openCustomFile())
+            .width(GENERAL_WIDTH)
+            .tooltip(Tooltip.create(Component.translatable("floatingdamageindicators.config.open_custom.tooltip")))
+            .build());
+
+        return grid;
+    }
+
     private CycleButton<Boolean> toggle(String translationKey, boolean initialValue, Consumer<Boolean> setter,
                                         int width, Tooltip tooltip) {
         CycleButton<Boolean> button = CycleButton.onOffBuilder(initialValue)
@@ -152,6 +173,7 @@ public final class FloatingDamageIndicatorsConfigScreen extends Screen {
                     ModConfig.resetFormats();
                     Path configDir = FloatingDamageIndicators.CONFIG_DIR;
                     if (configDir != null) {
+                        ModConfig.updateToggles(configDir);
                         ModConfig.updateFormats(configDir);
                     }
                     this.minecraft.setScreen(this.withTab(1));
@@ -172,10 +194,19 @@ public final class FloatingDamageIndicatorsConfigScreen extends Screen {
         }
     }
 
+    private void openCustomFile() {
+        Path configDir = FloatingDamageIndicators.CONFIG_DIR;
+        if (configDir != null) {
+            CustomDamageTypeStyles.ensureExists(configDir);
+            Util.getPlatform().openPath(configDir.resolve(CustomDamageTypeStyles.FILE_NAME));
+        }
+    }
+
     private void apply() {
         ModConfig config = ModConfig.get();
         config.showDamage = this.showDamage;
         config.showReceivedDamage = this.showReceivedDamage;
+        config.showHealing = this.showHealing;
         Path configDir = FloatingDamageIndicators.CONFIG_DIR;
         if (configDir != null) {
             ModConfig.updateToggles(configDir);

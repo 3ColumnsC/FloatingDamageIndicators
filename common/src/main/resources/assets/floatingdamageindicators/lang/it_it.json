@@ -1,5 +1,5 @@
 {
-  "modmenu.descriptionTranslation.floatingdamageindicators": "Aggiunge numeri di danno fluttuanti sopra ogni bersaglio che colpisci, e anche i tuoi danni subiti. Colorati in base al tipo di danno.",
+  "modmenu.descriptionTranslation.floatingdamageindicators": "Mostra numeri fluttuanti di danno e cura sopra ogni bersaglio, inclusi i danni che subisci, colorati per tipo di danno e completamente configurabili. Supporta stili personalizzati per tipi di danno vanilla/mod.",
   "floatingdamageindicators.config.title": "Indicatori di Danno Fluttuanti",
   "floatingdamageindicators.config.tab.general": "Generale",
   "floatingdamageindicators.config.show_damage": "Mostra i numeri di danno",
@@ -27,5 +27,17 @@
   "floatingdamageindicators.config.reset_formats.confirm": "Ripristina",
   "floatingdamageindicators.config.open_config": "Apri il file di configurazione",
   "floatingdamageindicators.config.open_config.tooltip": "Modifica colori, prefissi e opzioni per tipo nel file di configurazione.",
-  "floatingdamageindicators.config.apply": "Applica"
+  "floatingdamageindicators.config.apply": "Applica",
+  "floatingdamageindicators.config.show_healing": "Mostra numeri di cura",
+  "floatingdamageindicators.config.heal_targets": "Bersagli della cura",
+  "floatingdamageindicators.config.heal_targets.players": "Giocatori",
+  "floatingdamageindicators.config.heal_targets.all": "Giocatori e creature",
+  "floatingdamageindicators.config.heal_targets.self": "Solo te stesso",
+  "floatingdamageindicators.config.min_heal": "Cura minima",
+  "floatingdamageindicators.config.min_heal_hint": "Le cure inferiori a questo valore vengono ignorate. Imposta 0 per mostrarle tutte.",
+  "floatingdamageindicators.config.type.heal": "Cura",
+  "floatingdamageindicators.config.type.magic": "Danno magico",
+  "floatingdamageindicators.config.tab.custom": "Personalizzato",
+  "floatingdamageindicators.config.open_custom": "Apri il file degli stili personalizzati",
+  "floatingdamageindicators.config.open_custom.tooltip": "Assegna a qualsiasi ID di tipo di danno un colore e un prefisso personalizzati. Funziona con qualsiasi mod; le modifiche si applicano senza riavviare."
 }

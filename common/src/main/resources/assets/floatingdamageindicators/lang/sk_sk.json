@@ -1,5 +1,5 @@
 {
-  "modmenu.descriptionTranslation.floatingdamageindicators": "Pridáva plávajúce čísla poškodenia nad každý zasiahnutý cieľ a tiež tvoje vlastné obdržané poškodenie. Oboje obarvené podľa typu poškodenia.",
+  "modmenu.descriptionTranslation.floatingdamageindicators": "Zobrazuje plávajúce čísla poškodenia a liečenia nad každým cieľom, vrátane poškodenia, ktoré utrpíte, farebne odlíšené podľa typu poškodenia a plne konfigurovateľné. Podporuje vlastné štýly pre vanilla/modové typy poškodenia.",
   "floatingdamageindicators.config.title": "Plávajúce Ukazovatele Poškodenia",
   "floatingdamageindicators.config.tab.general": "Všeobecné",
   "floatingdamageindicators.config.show_damage": "Zobrazovať čísla poškodenia",
@@ -27,5 +27,17 @@
   "floatingdamageindicators.config.reset_formats.confirm": "Obnoviť",
   "floatingdamageindicators.config.open_config": "Otvoriť konfiguračný súbor",
   "floatingdamageindicators.config.open_config.tooltip": "Upravte farby, predpony a možnosti podľa typu v konfiguračnom súbore.",
-  "floatingdamageindicators.config.apply": "Použiť"
+  "floatingdamageindicators.config.apply": "Použiť",
+  "floatingdamageindicators.config.show_healing": "Zobrazovať čísla liečenia",
+  "floatingdamageindicators.config.heal_targets": "Ciele liečenia",
+  "floatingdamageindicators.config.heal_targets.players": "Hráči",
+  "floatingdamageindicators.config.heal_targets.all": "Hráči a stvorenia",
+  "floatingdamageindicators.config.heal_targets.self": "Iba ty sám",
+  "floatingdamageindicators.config.min_heal": "Minimálne liečenie",
+  "floatingdamageindicators.config.min_heal_hint": "Liečenie pod touto hodnotou sa ignoruje. Nastavte 0 na zobrazenie všetkého.",
+  "floatingdamageindicators.config.type.heal": "Liečenie",
+  "floatingdamageindicators.config.type.magic": "Magické poškodenie",
+  "floatingdamageindicators.config.tab.custom": "Vlastné",
+  "floatingdamageindicators.config.open_custom": "Otvoriť súbor vlastných štýlov",
+  "floatingdamageindicators.config.open_custom.tooltip": "Priraď ľubovoľnému ID typu poškodenia vlastnú farbu a prefix. Funguje s akýmkoľvek modom; zmeny sa prejavia bez reštartu."
 }

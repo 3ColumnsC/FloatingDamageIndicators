@@ -1,5 +1,5 @@
 {
-  "modmenu.descriptionTranslation.floatingdamageindicators": "Voegt zwevende schadegetallen toe boven elk doelwit dat je raakt, en ook je eigen ontvangen schade. Gekleurd op basis van het schadetype.",
+  "modmenu.descriptionTranslation.floatingdamageindicators": "Toont zwevende schade- en genezingsgetallen boven elk doelwit, inclusief de schade die je zelf ontvangt, kleurgecodeerd per schadetype en volledig aanpasbaar. Ondersteunt aangepaste stijlen voor vanilla/mod-schadetypes.",
   "floatingdamageindicators.config.title": "Zwevende Schade-indicatoren",
   "floatingdamageindicators.config.tab.general": "Algemeen",
   "floatingdamageindicators.config.show_damage": "Schadegetallen tonen",
@@ -27,5 +27,17 @@
   "floatingdamageindicators.config.reset_formats.confirm": "Resetten",
   "floatingdamageindicators.config.open_config": "Configuratiebestand openen",
   "floatingdamageindicators.config.open_config.tooltip": "Bewerk kleuren, prefixen en opties per type in het configuratiebestand.",
-  "floatingdamageindicators.config.apply": "Toepassen"
+  "floatingdamageindicators.config.apply": "Toepassen",
+  "floatingdamageindicators.config.show_healing": "Genezingsgetallen tonen",
+  "floatingdamageindicators.config.heal_targets": "Genezingsdoelen",
+  "floatingdamageindicators.config.heal_targets.players": "Spelers",
+  "floatingdamageindicators.config.heal_targets.all": "Spelers en wezens",
+  "floatingdamageindicators.config.heal_targets.self": "Alleen jezelf",
+  "floatingdamageindicators.config.min_heal": "Minimale genezing",
+  "floatingdamageindicators.config.min_heal_hint": "Genezingen onder deze waarde worden genegeerd. Zet op 0 om alles te tonen.",
+  "floatingdamageindicators.config.type.heal": "Genezing",
+  "floatingdamageindicators.config.type.magic": "Magieschade",
+  "floatingdamageindicators.config.tab.custom": "Aangepast",
+  "floatingdamageindicators.config.open_custom": "Aangepast stijlbestand openen",
+  "floatingdamageindicators.config.open_custom.tooltip": "Geef elke schade-type-ID een eigen kleur en voorvoegsel. Werkt met elke mod; wijzigingen worden toegepast zonder herstart."
 }

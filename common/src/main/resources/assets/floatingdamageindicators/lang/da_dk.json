@@ -1,5 +1,5 @@
 {
-  "modmenu.descriptionTranslation.floatingdamageindicators": "Tilføjer svævende skadetal over hvert mål, du rammer, samt din egen modtagne skade. Farvekodet efter skadetype.",
+  "modmenu.descriptionTranslation.floatingdamageindicators": "Viser flydende skade- og helingstal over hvert mål, inklusive den skade du selv tager, farvekodet efter skadetype og fuldt tilpasselige. Understøtter brugerdefinerede stilarter til vanilla-/mod-skadetyper.",
   "floatingdamageindicators.config.title": "Svævende Skadeindikatorer",
   "floatingdamageindicators.config.tab.general": "Generelt",
   "floatingdamageindicators.config.show_damage": "Vis skadetal",
@@ -27,5 +27,17 @@
   "floatingdamageindicators.config.reset_formats.confirm": "Nulstil",
   "floatingdamageindicators.config.open_config": "Åbn konfigurationsfil",
   "floatingdamageindicators.config.open_config.tooltip": "Rediger farver, præfikser og indstillinger pr. type i konfigurationsfilen.",
-  "floatingdamageindicators.config.apply": "Anvend"
+  "floatingdamageindicators.config.apply": "Anvend",
+  "floatingdamageindicators.config.show_healing": "Vis helingstal",
+  "floatingdamageindicators.config.heal_targets": "Mål for heling",
+  "floatingdamageindicators.config.heal_targets.players": "Spillere",
+  "floatingdamageindicators.config.heal_targets.all": "Spillere og væsener",
+  "floatingdamageindicators.config.heal_targets.self": "Kun dig selv",
+  "floatingdamageindicators.config.min_heal": "Mindste heling",
+  "floatingdamageindicators.config.min_heal_hint": "Helinger under denne værdi ignoreres. Sæt til 0 for at vise alt.",
+  "floatingdamageindicators.config.type.heal": "Heling",
+  "floatingdamageindicators.config.type.magic": "Magisk skade",
+  "floatingdamageindicators.config.tab.custom": "Brugerdefineret",
+  "floatingdamageindicators.config.open_custom": "Åbn brugerdefineret stilfil",
+  "floatingdamageindicators.config.open_custom.tooltip": "Tildel enhver skadetype-ID sin egen farve og præfiks. Virker med alle mods; ændringer anvendes uden genstart."
 }
