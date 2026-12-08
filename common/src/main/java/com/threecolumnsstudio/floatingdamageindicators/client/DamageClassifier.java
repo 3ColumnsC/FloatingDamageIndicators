@@ -44,6 +44,17 @@ public final class DamageClassifier {
         return getPrefix(type);
     }
 
+    public static boolean shouldShowNumber(DamageType type, String styleId) {
+        Objects.requireNonNull(type);
+        if (type != DamageType.RECEIVING && supportsStyle(type)) {
+            CustomDamageTypeStyles.StyleEntry style = CustomDamageTypeStyles.getStyleFor(styleId);
+            if (style != null && style.showDamage() != null) {
+                return style.showDamage();
+            }
+        }
+        return ModConfig.get().getEffectiveFormat(type).showDamage;
+    }
+
     private static boolean supportsStyle(DamageType type) {
         return type != DamageType.CRITICAL && type != DamageType.INSTANT_KILL && type != DamageType.HEAL
             && type != DamageType.POISON;

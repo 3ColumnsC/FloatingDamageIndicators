@@ -94,7 +94,7 @@ Healing options:
 
 ### Custom damage type styles
 
-You can give any damage type ID its own color and prefix. This lives in a **separate client-side file**, so a mistake there can never break the main config:
+You can give any damage type ID its own color, prefix and whether the damage number is shown. This lives in a **separate client-side file**, so a mistake there can never break the main config:
 
 ```
 config/floatingdamageindicators-custom-damagetype.json
@@ -104,13 +104,13 @@ It is generated as an empty `{}` on first launch and **never** rewritten. Exampl
 
 ```json
 {
-  "minecraft:player_attack": { "color":"#FF00FF","prefix":"HIT " },
-  "irons_spellbooks:fire_magic": { "color": "#FF7A18" },
+  "minecraft:player_attack": { "color": "#FF00FF", "prefix": "HIT ", "showDamage": true },
+  "irons_spellbooks:fire_magic": { "color": "#FF7A18", "showDamage": false },
   "irons_spellbooks:ice_magic": { "color": "#7FD7FF", "prefix": "\u2744 " }
 }
 ```
 
-- `color` (`#RRGGBB`) and `prefix` are optional; missing fields fall back to the normal type style.
+- `color` (`#RRGGBB`), `prefix` and `showDamage` are optional. Missing `color`/`prefix` fall back to the normal type style; if `showDamage` is omitted, the type's normal "Show number" setting applies (set it to `false` to show only the prefix).
 - Only the ID syntax is validated. IDs that don't exist yet (or never appear) are simply unused.
 - `CRITICAL`, `INSTANT_KILL`, `HEAL` and `POISON` keep their own style. `RECEIVING` takes the custom color but keeps `(You)`.
 - Works with any mod and adds no dependencies. Open it from the **Custom** tab or edit it by hand.
