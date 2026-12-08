@@ -1,7 +1,6 @@
 package com.threecolumnsstudio.floatingdamageindicators.client;
 
 import com.threecolumnsstudio.floatingdamageindicators.DamageType;
-import com.threecolumnsstudio.floatingdamageindicators.ModConfig;
 import net.minecraft.world.phys.Vec3;
 
 import java.util.Locale;
@@ -23,7 +22,7 @@ public class DamageNumberEntry {
         this.styleId = styleId == null ? "" : styleId;
         this.age = 0;
         String prefix = DamageClassifier.getPrefix(type, this.styleId);
-        boolean showNum = ModConfig.get().getEffectiveFormat(type).showDamage;
+        boolean showNum = DamageClassifier.shouldShowNumber(type, this.styleId);
         String num = showNum ? String.format(Locale.ROOT, "%.1f", this.damage) : "";
         String sep = (!prefix.isEmpty() && !num.isEmpty() && !prefix.endsWith(" ")) ? " " : "";
         this.cachedText = prefix + sep + num;

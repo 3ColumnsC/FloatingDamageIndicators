@@ -5,6 +5,7 @@ import com.google.gson.GsonBuilder;
 import com.google.gson.JsonElement;
 import com.google.gson.JsonObject;
 import com.google.gson.JsonParser;
+import com.google.gson.JsonPrimitive;
 import net.minecraft.resources.Identifier;
 import org.slf4j.Logger;
 import org.slf4j.LoggerFactory;
@@ -33,7 +34,7 @@ public final class CustomDamageTypeStyles {
 
     private CustomDamageTypeStyles() {}
 
-    public record StyleEntry(String color, String prefix) {}
+    public record StyleEntry(String color, String prefix, Boolean showDamage) {}
 
     public static StyleEntry getStyleFor(String id) {
         if (id == null || id.isEmpty()) {
@@ -167,10 +168,11 @@ public final class CustomDamageTypeStyles {
                 JsonObject style = entry.getValue().getAsJsonObject();
                 String color = ModConfig.sanitizeOptionalColor(jsonString(style, "color"));
                 String prefix = ModConfig.sanitizeOptionalPrefix(jsonString(style, "prefix"));
-                if (color == null && prefix == null) {
+                Boolean showDamage = jsonOptionalBool(style, "showDamage");
+                if (color == null && prefix == null && showDamage == null) {
                     continue;
                 }
-                parsed.put(id, new StyleEntry(color, prefix));
+                parsed.put(id, new StyleEntry(color, prefix, showDamage));
             } catch (Exception ex) {
                 LOGGER.warn("Skipping invalid custom style entry ({})", ex.getClass().getSimpleName());
             }
@@ -190,6 +192,21 @@ public final class CustomDamageTypeStyles {
         JsonElement el = obj.get(key);
         if (el != null && el.isJsonPrimitive() && el.getAsJsonPrimitive().isString()) {
             return el.getAsString();
+        }
+        return null;
+    }
+
+    private static Boolean jsonOptionalBool(JsonObject obj, String key) {
+        JsonElement el = obj.get(key);
+        if (el == null || el.isJsonNull() || !el.isJsonPrimitive()) {
+            return null;
+        }
+        JsonPrimitive p = el.getAsJsonPrimitive();
+        if (p.isBoolean()) {
+            return p.getAsBoolean();
+        }
+        if (p.isNumber()) {
+            return p.getAsInt() != 0;
         }
         return null;
     }
